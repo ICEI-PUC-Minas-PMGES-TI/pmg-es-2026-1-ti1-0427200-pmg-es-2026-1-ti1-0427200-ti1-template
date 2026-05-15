@@ -1,6 +1,3 @@
-/* ═══════════════════════════════════════════
-   DADOS E ESTADO
-═══════════════════════════════════════════ */
 const hoje = new Date();
 let cursor = new Date(hoje);
 let visao = 'mes';
@@ -60,9 +57,6 @@ let eventos = [
   },
 ];
 
-/* ═══════════════════════════════════════════
-   CONSTANTES
-═══════════════════════════════════════════ */
 const MESES = [
   'Janeiro','Fevereiro','Março','Abril','Maio','Junho',
   'Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'
@@ -106,9 +100,6 @@ const NOME_TIPO = {
   outro:      'Outro',
 };
 
-/* ═══════════════════════════════════════════
-   FUNÇÕES AUXILIARES
-═══════════════════════════════════════════ */
 function gerarId() {
   return Math.random().toString(36).slice(2);
 }
@@ -134,9 +125,6 @@ function inicioDaSemana(data) {
   return nova;
 }
 
-/* ═══════════════════════════════════════════
-   RENDERIZAÇÃO PRINCIPAL
-═══════════════════════════════════════════ */
 function renderizar() {
   atualizarPeriodo();
   const area = document.getElementById('conteudo');
@@ -167,9 +155,6 @@ function atualizarPeriodo() {
   }
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: MÊS
-═══════════════════════════════════════════ */
 function renderizarMes(area) {
   const ano = cursor.getFullYear();
   const mes = cursor.getMonth();
@@ -178,7 +163,6 @@ function renderizarMes(area) {
   const inicioDaSemanaDoMes = primeiroDia.getDay();
   const hojeStr = formatarData(hoje);
 
-  // Montar células (sempre 42 = 6 linhas × 7 dias)
   const celulas = [];
   for (let i = inicioDaSemanaDoMes - 1; i >= 0; i--) {
     celulas.push({ data: somarDias(primeiroDia, -i - 1), outroMes: true });
@@ -218,13 +202,11 @@ function renderizarMes(area) {
         ${restantes > 0 ? `<div class="cal-mais-eventos">+${restantes} mais</div>` : ''}
       </div>`;
 
-    // Clicar na célula abre modal para novo evento nessa data
     celula.addEventListener('click', e => {
       if (e.target.classList.contains('cal-evento-chip') || e.target.classList.contains('cal-mais-eventos')) return;
       abrirModal(null, dataStr);
     });
 
-    // Clicar no chip do evento abre popup
     celula.querySelectorAll('.cal-evento-chip').forEach(chip => {
       chip.addEventListener('click', e => {
         e.stopPropagation();
@@ -236,9 +218,6 @@ function renderizarMes(area) {
   });
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: SEMANA
-═══════════════════════════════════════════ */
 function renderizarSemana(area) {
   const inicio = inicioDaSemana(cursor);
   const dias = Array.from({ length: 7 }, (_, i) => somarDias(inicio, i));
@@ -290,9 +269,6 @@ function renderizarSemana(area) {
   });
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: DIA
-═══════════════════════════════════════════ */
 function renderizarDia(area) {
   const dataStr = formatarData(cursor);
   const eHoje = dataStr === formatarData(hoje);
@@ -339,9 +315,6 @@ function renderizarDia(area) {
   });
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: AGENDA
-═══════════════════════════════════════════ */
 function renderizarAgenda(area) {
   const ano = cursor.getFullYear();
   const mes = cursor.getMonth();
@@ -388,9 +361,6 @@ function renderizarAgenda(area) {
   });
 }
 
-/* ═══════════════════════════════════════════
-   MODAL – ABRIR / FECHAR / SALVAR
-═══════════════════════════════════════════ */
 function abrirModal(id, dataPreenchida, horaPreenchida) {
   eventoEditandoId = id || null;
   fecharPopup();
@@ -456,9 +426,6 @@ function salvarEvento() {
   renderizar();
 }
 
-/* ═══════════════════════════════════════════
-   POPUP – EXIBIR / FECHAR
-═══════════════════════════════════════════ */
 function mostrarPopupEvento(id, ancora) {
   const ev = eventos.find(e => e.id === id);
   if (!ev) return;
@@ -487,8 +454,6 @@ function mostrarPopupEvento(id, ancora) {
   descricaoEl.textContent = ev.descricao || '';
   descricaoEl.style.display = ev.descricao ? '' : 'none';
 
-  // Posicionar popup próximo ao elemento clicado
-  const rect = ancora.getBoundingClientRect();
   popup.classList.add('aberto');
 
   let topo = rect.bottom + 8;
@@ -505,9 +470,6 @@ function fecharPopup() {
   popupEventoId = null;
 }
 
-/* ═══════════════════════════════════════════
-   NAVEGAÇÃO TEMPORAL
-═══════════════════════════════════════════ */
 document.getElementById('btn-anterior').addEventListener('click', () => {
   if (visao === 'mes')         cursor = new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1);
   else if (visao === 'semana') cursor = somarDias(cursor, -7);
@@ -529,9 +491,6 @@ document.getElementById('btn-hoje').addEventListener('click', () => {
   renderizar();
 });
 
-/* ═══════════════════════════════════════════
-   TROCA DE VISUALIZAÇÃO
-═══════════════════════════════════════════ */
 document.querySelectorAll('.topo-vis-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('.topo-vis-btn').forEach(b => b.classList.remove('ativo'));
@@ -542,22 +501,15 @@ document.querySelectorAll('.topo-vis-btn').forEach(btn => {
   });
 });
 
-/* ═══════════════════════════════════════════
-   BOTÕES DO MODAL
-═══════════════════════════════════════════ */
 document.getElementById('btn-novo-evento').addEventListener('click', () => abrirModal());
 document.getElementById('modal-fechar').addEventListener('click', fecharModal);
 document.getElementById('btn-cancelar').addEventListener('click', fecharModal);
 document.getElementById('btn-salvar').addEventListener('click', salvarEvento);
 
-// Fechar modal ao clicar fora
 document.getElementById('modal-fundo').addEventListener('click', e => {
   if (e.target === e.currentTarget) fecharModal();
 });
 
-/* ═══════════════════════════════════════════
-   BOTÕES DO POPUP
-═══════════════════════════════════════════ */
 document.getElementById('popup-btn-editar').addEventListener('click', () => {
   if (popupEventoId) abrirModal(popupEventoId);
 });
@@ -569,7 +521,6 @@ document.getElementById('popup-btn-excluir').addEventListener('click', () => {
   renderizar();
 });
 
-// Fechar popup ao clicar fora dele
 document.addEventListener('click', e => {
   const popup = document.getElementById('popup-evento');
   if (popup.classList.contains('aberto') && !popup.contains(e.target) && !e.target.dataset.id) {
@@ -577,9 +528,6 @@ document.addEventListener('click', e => {
   }
 });
 
-/* ═══════════════════════════════════════════
-   MENU LATERAL
-═══════════════════════════════════════════ */
 document.querySelectorAll('.lateral-item').forEach(item => {
   item.addEventListener('click', () => {
     document.querySelectorAll('.lateral-item').forEach(i => i.classList.remove('ativo'));
@@ -587,7 +535,4 @@ document.querySelectorAll('.lateral-item').forEach(item => {
   });
 });
 
-/* ═══════════════════════════════════════════
-   INICIALIZAR
-═══════════════════════════════════════════ */
 renderizar();
