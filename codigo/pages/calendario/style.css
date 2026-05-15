@@ -554,7 +554,9 @@ body {
   line-height: 1.7;
 }
 
-.sb-radio,
+.sb-radio {
+  display: none;
+}
 .tb-view-radio {
   display: none;
 }
