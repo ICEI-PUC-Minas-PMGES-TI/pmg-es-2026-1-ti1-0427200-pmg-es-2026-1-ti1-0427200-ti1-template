@@ -471,18 +471,26 @@ function fecharPopup() {
 }
 
 document.getElementById('btn-anterior').addEventListener('click', () => {
-  if (visao === 'mes')         cursor = new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1);
-  else if (visao === 'semana') cursor = somarDias(cursor, -7);
-  else if (visao === 'dia')    cursor = somarDias(cursor, -1);
-  else                         cursor = new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1);
+  if (visao === 'mes')         
+    cursor = new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1);
+  else if (visao === 'semana') 
+    cursor = somarDias(cursor, -7);
+  else if (visao === 'dia')    
+    cursor = somarDias(cursor, -1);
+  else                         
+    cursor = new Date(cursor.getFullYear(), cursor.getMonth() - 1, 1);
   renderizar();
 });
 
 document.getElementById('btn-proximo').addEventListener('click', () => {
-  if (visao === 'mes')         cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1);
-  else if (visao === 'semana') cursor = somarDias(cursor, 7);
-  else if (visao === 'dia')    cursor = somarDias(cursor, 1);
-  else                         cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1);
+  if (visao === 'mes')         
+    cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1);
+  else if (visao === 'semana') 
+    cursor = somarDias(cursor, 7);
+  else if (visao === 'dia')    
+    cursor = somarDias(cursor, 1);
+  else                         
+    cursor = new Date(cursor.getFullYear(), cursor.getMonth() + 1, 1);
   renderizar();
 });
 
@@ -507,7 +515,8 @@ document.getElementById('btn-cancelar').addEventListener('click', fecharModal);
 document.getElementById('btn-salvar').addEventListener('click', salvarEvento);
 
 document.getElementById('modal-fundo').addEventListener('click', e => {
-  if (e.target === e.currentTarget) fecharModal();
+  if (e.target === e.currentTarget) 
+    fecharModal();
 });
 
 document.getElementById('popup-btn-editar').addEventListener('click', () => {

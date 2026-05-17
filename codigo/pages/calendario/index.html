@@ -13,6 +13,7 @@
   </head>
   <body>
     <div class="pagina">
+      <!-- BARRA LATERAL -->
       <aside class="lateral">
         <div class="lateral-logo">
           <div class="lateral-logo-icone">
@@ -31,7 +32,7 @@
         <nav class="lateral-menu">
           <div class="lateral-secao">Principal</div>
 
-          <div class="lateral-item" data-pagina="dashboard">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <rect x="3" y="3" width="7" height="7" rx="1" />
@@ -41,9 +42,9 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Dashboard</span>
-          </div>
+          </a>
 
-          <div class="lateral-item" data-pagina="mensagens">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <path
@@ -52,9 +53,9 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Mensagens</span>
-          </div>
+          </a>
 
-          <div class="lateral-item ativo" data-pagina="calendario">
+          <a class="lateral-item ativo" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <rect x="3" y="4" width="18" height="18" rx="2" />
@@ -64,9 +65,9 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Calendário</span>
-          </div>
+          </a>
 
-          <div class="lateral-item" data-pagina="vagas">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <path d="M4 22V12a8 8 0 0 1 16 0v10" />
@@ -75,9 +76,9 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Vagas</span>
-          </div>
+          </a>
 
-          <div class="lateral-item" data-pagina="candidaturas">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <path
@@ -89,19 +90,19 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Candidaturas</span>
-          </div>
+          </a>
 
-          <div class="lateral-item" data-pagina="noticias">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h8M4 18h16" /></svg>
             </div>
             <span class="lateral-item-nome">Notícias</span>
-          </div>
+          </a>
 
           <div class="lateral-divisor"></div>
           <div class="lateral-secao">Conta</div>
 
-          <div class="lateral-item" data-pagina="perfil">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
@@ -109,9 +110,9 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Meu Perfil</span>
-          </div>
+          </a>
 
-          <div class="lateral-item" data-pagina="configuracoes">
+          <a class="lateral-item" href="#">
             <div class="lateral-item-icone">
               <svg viewBox="0 0 24 24">
                 <circle cx="12" cy="12" r="3" />
@@ -121,7 +122,7 @@
               </svg>
             </div>
             <span class="lateral-item-nome">Configurações</span>
-          </div>
+          </a>
         </nav>
 
         <div class="lateral-rodape">
@@ -142,26 +143,11 @@
 
       <header class="topo">
         <div class="topo-titulo">Calendário</div>
-
-        <div class="topo-separador"></div>
-
-        <div class="topo-visualizacao">
-          <button class="topo-vis-btn ativo" data-visao="mes">Mês</button>
-          <button class="topo-vis-btn" data-visao="semana">Semana</button>
-          <button class="topo-vis-btn" data-visao="dia">Dia</button>
-          <button class="topo-vis-btn" data-visao="agenda">Agenda</button>
-        </div>
-
-        <div class="topo-navegacao">
-          <button class="topo-nav-btn" id="btn-anterior">&#8249;</button>
-          <button class="topo-hoje-btn" id="btn-hoje">Hoje</button>
-          <button class="topo-nav-btn" id="btn-proximo">&#8250;</button>
-        </div>
-
+        
         <span class="topo-periodo" id="topo-periodo"></span>
-
+        
         <div class="topo-espaco"></div>
-
+        
         <button class="topo-novo-btn" id="btn-novo-evento">
           <svg viewBox="0 0 24 24">
             <line x1="12" y1="5" x2="12" y2="19" />
@@ -169,15 +155,13 @@
           </svg>
           Novo evento
         </button>
-
-        <div class="topo-usuario">
-          <span class="topo-usuario-nome">Ana Martins</span>
-          <div class="topo-usuario-avatar">AM</div>
-        </div>
       </header>
 
+      <!-- ÁREA PRINCIPAL DO CALENDÁRIO -->
       <main class="conteudo" id="conteudo"></main>
     </div>
+
+    <!-- MODAL – NOVO / EDITAR EVENTO -->
     <div class="modal-fundo" id="modal-fundo">
       <div class="modal">
         <div class="modal-cabecalho">
@@ -255,6 +239,7 @@
       </div>
     </div>
 
+    <!-- POPUP – DETALHE DO EVENTO -->
     <div class="popup-evento" id="popup-evento">
       <div class="popup-barra-cor" id="popup-barra-cor"></div>
       <div class="popup-corpo">
