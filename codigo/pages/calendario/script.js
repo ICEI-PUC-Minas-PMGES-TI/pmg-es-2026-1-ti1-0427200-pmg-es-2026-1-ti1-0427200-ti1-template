@@ -1,3 +1,4 @@
+// Dados e estado do calendário
 const hoje = new Date();
 let cursor = new Date(hoje);
 let eventoEditandoId = null;
@@ -66,6 +67,7 @@ function converterData(texto) {
   return new Date(ano, mes - 1, dia);
 }
 
+// Renderiza o calendário mensal na tela
 function renderizar() {
   const elementoPeriodo = document.getElementById("topo-periodo");
   if (elementoPeriodo) {
@@ -194,7 +196,7 @@ function mostrarPopupEvento(id, ancora) {
     COR_TEXTO_TIPO[ev.tipo];
   popup.classList.add("aberto");
 
-  const rect = ancora.getBoundingClientRect(); // Aqui tinha um bug no seu código original!
+const rect = ancora.getBoundingClientRect();
   let topo = rect.bottom + 8;
   let esquerda = rect.left;
   popup.style.top = `${topo}px`;
@@ -206,7 +208,6 @@ function fecharPopup() {
   popupEventoId = null;
 }
 
-// --- EVENTOS DE CLIQUE ---
 const btnNovoEvento = document.getElementById("btn-novo-evento");
 if (btnNovoEvento) btnNovoEvento.addEventListener("click", () => abrirModal());
 
@@ -224,5 +225,4 @@ document.getElementById("popup-btn-excluir").addEventListener("click", () => {
   renderizar();
 });
 
-// Inicialização
 renderizar();

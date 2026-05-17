@@ -1,6 +1,3 @@
-/* ═══════════════════════════════════════════
-   RESET E BASE
-═══════════════════════════════════════════ */
 *,
 *::before,
 *::after {
@@ -18,9 +15,6 @@ body {
   overflow: hidden;
 }
 
-/* ═══════════════════════════════════════════
-   LAYOUT PRINCIPAL
-═══════════════════════════════════════════ */
 .pagina {
   display: grid;
   grid-template-columns: 240px 1fr;
@@ -28,9 +22,7 @@ body {
   height: 100vh;
 }
 
-/* ═══════════════════════════════════════════
-   BARRA LATERAL
-═══════════════════════════════════════════ */
+/* Barra lateral com navegação e perfil */
 .lateral {
   grid-row: 1 / -1;
   background: #0f2d52;
@@ -238,9 +230,7 @@ body {
   stroke-linejoin: round;
 }
 
-/* ═══════════════════════════════════════════
-   TOPO
-═══════════════════════════════════════════ */
+/* Topo com título, período e botão de novo evento */
 .topo {
   grid-column: 2;
   background: #fff;
@@ -250,7 +240,7 @@ body {
   padding: 0 28px;
   gap: 16px;
   height: 58px;
-  position: relative; /* <-- ADICIONE ESTA LINHA */
+  position: relative;
 }
 
 .topo-titulo {
@@ -265,7 +255,6 @@ body {
   font-weight: 500;
   color: #0f2d52;
   text-align: center;
-  /* As 4 linhas abaixo fazem a centralização absoluta no meio da tela */
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
@@ -342,9 +331,7 @@ body {
   color: #633806;
 }
 
-/* ═══════════════════════════════════════════
-   ÁREA DE CONTEÚDO
-═══════════════════════════════════════════ */
+/* Área principal onde o calendário é renderizado */
 .conteudo {
   grid-column: 2;
   background: #f5f4f0;
@@ -353,9 +340,6 @@ body {
   flex-direction: column;
 }
 
-/* ═══════════════════════════════════════════
-   CORES DOS TIPOS DE EVENTO
-═══════════════════════════════════════════ */
 .tipo-entrevista {
   background: #dbeafd;
   color: #185fa5;
@@ -381,9 +365,6 @@ body {
   color: #c0392b;
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: MÊS
-═══════════════════════════════════════════ */
 .cal-mes {
   display: flex;
   flex-direction: column;
@@ -506,9 +487,6 @@ body {
   color: #185fa5;
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: SEMANA
-═══════════════════════════════════════════ */
 .cal-semana {
   display: flex;
   flex-direction: column;
@@ -626,9 +604,6 @@ body {
   opacity: 0.85;
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: DIA
-═══════════════════════════════════════════ */
 .cal-dia {
   display: flex;
   flex-direction: column;
@@ -739,9 +714,6 @@ body {
   opacity: 0.75;
 }
 
-/* ═══════════════════════════════════════════
-   VISUALIZAÇÃO: AGENDA
-═══════════════════════════════════════════ */
 .cal-agenda {
   flex: 1;
   overflow-y: auto;
@@ -833,9 +805,6 @@ body {
   font-size: 13px;
 }
 
-/* ═══════════════════════════════════════════
-   MODAL DE EVENTO
-═══════════════════════════════════════════ */
 .modal-fundo {
   position: fixed;
   inset: 0;
@@ -1007,9 +976,6 @@ body {
   background: #185fa5;
 }
 
-/* ═══════════════════════════════════════════
-   POPUP DE DETALHE DO EVENTO
-═══════════════════════════════════════════ */
 .popup-evento {
   position: fixed;
   background: #fff;
