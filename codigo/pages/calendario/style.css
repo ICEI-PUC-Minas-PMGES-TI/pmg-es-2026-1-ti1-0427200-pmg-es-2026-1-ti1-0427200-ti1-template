@@ -45,36 +45,17 @@ body {
   pointer-events: none;
 }
 
-.lateral-logo {
+.sb-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
   padding: 24px 20px 20px;
   border-bottom: 0.5px solid rgba(255, 255, 255, 0.08);
   flex-shrink: 0;
 }
 
-.lateral-logo-icone {
-  width: 34px;
-  height: 34px;
-  background: #ef9f27;
-  border-radius: 9px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.lateral-logo-icone svg {
-  width: 18px;
-  height: 18px;
-}
-
-.lateral-logo-nome {
-  font-size: 15px;
-  font-weight: 500;
-  color: #fff;
-  letter-spacing: -0.3px;
+.sb-logo img {
+  height: 25px;
+  width: auto;
 }
 
 .lateral-menu {
