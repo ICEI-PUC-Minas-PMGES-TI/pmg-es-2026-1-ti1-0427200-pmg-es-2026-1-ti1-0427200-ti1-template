@@ -1,14 +1,14 @@
 {
   "usuarios": [
     {
-      "id": 1,
+      "id": "1",
       "login": "admin",
       "senha": "123",
       "nome": "Administrador do Sistema",
       "email": "admin@abc.com"
     },
     {
-      "id": 2,
+      "id": "2",
       "login": "user",
       "senha": "123",
       "nome": "Usuario Comum",
@@ -19,7 +19,73 @@
       "senha": "123",
       "nome": "Rommel",
       "email": "rommel@gmail.com",
-      "id": 3
+      "id": "3"
     }
-  ]
+  ],
+  "cameras": [
+    {
+      "identifier": "CAM-0001",
+      "nickname": "Câmera Fernando",
+      "latitude": -19.922731,
+      "longitude": -43.945094,
+      "installationDate": "2026-04-19",
+      "batteryLifeSpanInWeeks": "2",
+      "id": "nYEF8PQjRrY"
+    },
+    {
+      "identifier": "CAM-0003",
+      "nickname": "Câmera Savassi",
+      "latitude": -19.9351186,
+      "longitude": -43.9390234,
+      "installationDate": "2026-04-21",
+      "batteryLifeSpanInWeeks": "3",
+      "id": "fjLe2tpEajs"
+    },
+    {
+      "identifier": "CAM-0004",
+      "nickname": "Câmera Centro",
+      "latitude": -19.9196219,
+      "longitude": -43.9448197,
+      "installationDate": "2026-04-22",
+      "batteryLifeSpanInWeeks": "6",
+      "id": "AaQQ2oCfhGE"
+    },
+    {
+      "identifier": "identificador único",
+      "nickname": "teste câmera",
+      "latitude": "-13",
+      "longitude": "40",
+      "batteryLifeSpanInWeeks": "90",
+      "installationDate": "2026-05-07",
+      "id": "TYdQh8K-1b4"
+    },
+    {
+      "identifier": "identificador-teste",
+      "nickname": "ponto-norte",
+      "latitude": "19",
+      "longitude": "-42",
+      "batteryLifeSpanInWeeks": "12",
+      "installationDate": "2026-05-14",
+      "id": "eGWcXSWOqOU"
+    },
+    {
+      "identifier": "new camera",
+      "nickname": "new camera teste",
+      "latitude": "19.8783",
+      "longitude": "43.978827631",
+      "batteryLifeSpanInWeeks": "12",
+      "installationDate": "2026-05-02",
+      "id": "SCLEXkm0XE0"
+    },
+    {
+      "identifier": "new camera ",
+      "nickname": "camera 20020",
+      "latitude": 90,
+      "longitude": 180,
+      "batteryLifeSpanInWeeks": "10",
+      "installationDate": "2026-05-12",
+      "id": "FRck0toobQI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
