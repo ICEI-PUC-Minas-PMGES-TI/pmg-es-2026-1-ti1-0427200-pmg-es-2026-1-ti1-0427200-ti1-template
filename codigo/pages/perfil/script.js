@@ -388,3 +388,243 @@ async function renderizarInteresses() {
       '<p class="favoritos-vazio">Erro ao carregar vagas com interesse.</p>';
   }
 }
+
+const CHAVE_CURRICULOS = "curriculosUsuario";
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    inicializarCurriculos();
+
+});
+
+function inicializarCurriculos() {
+
+    const input = document.getElementById(
+        "input-curriculo"
+    );
+
+    const btnCriar = document.getElementById(
+        "btn-criar-curriculo"
+    );
+
+    if(input){
+
+        input.addEventListener(
+            "change",
+            anexarCurriculo
+        );
+
+    }
+
+    if(btnCriar){
+
+        btnCriar.addEventListener(
+            "click",
+            criarCurriculo
+        );
+
+    }
+
+    renderizarCurriculos();
+
+}
+
+function obterCurriculos() {
+
+    return JSON.parse(
+
+        localStorage.getItem(
+            CHAVE_CURRICULOS
+        )
+
+    ) || [];
+
+}
+
+function salvarCurriculos(lista) {
+
+    localStorage.setItem(
+
+        CHAVE_CURRICULOS,
+
+        JSON.stringify(lista)
+
+    );
+
+}
+
+function anexarCurriculo(evento) {
+
+    const arquivo = evento.target.files[0];
+
+    if(!arquivo) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function(e){
+
+        const curriculos =
+            obterCurriculos();
+
+        curriculos.push({
+
+            id: Date.now(),
+
+            nome: arquivo.name,
+
+            data:
+                new Date()
+                .toLocaleDateString(),
+
+            arquivo:
+                e.target.result
+
+        });
+
+        salvarCurriculos(
+            curriculos
+        );
+
+        renderizarCurriculos();
+
+    };
+
+    reader.readAsDataURL(
+        arquivo
+    );
+
+}
+
+function criarCurriculo() {
+
+    const nome = prompt(
+        "Nome do currículo:"
+    );
+
+    if(!nome) return;
+
+    const curriculos =
+        obterCurriculos();
+
+    curriculos.push({
+
+        id: Date.now(),
+
+        nome:
+            nome + ".pdf",
+
+        data:
+            new Date()
+            .toLocaleDateString(),
+
+        arquivo:null
+
+    });
+
+    salvarCurriculos(
+        curriculos
+    );
+
+    renderizarCurriculos();
+
+}
+
+function renderizarCurriculos() {
+
+    const lista =
+        document.getElementById(
+            "lista-curriculos"
+        );
+
+    if(!lista) return;
+
+    const curriculos =
+        obterCurriculos();
+
+    lista.innerHTML = "";
+
+    curriculos.forEach(curriculo => {
+
+        const item =
+            document.createElement(
+                "div"
+            );
+
+        item.className =
+            "curriculo-item";
+
+        item.innerHTML = `
+
+        <div class="curriculo-info">
+
+            <div class="curriculo-nome">
+                ${curriculo.nome}
+            </div>
+
+            <div class="curriculo-data">
+                ${curriculo.data}
+            </div>
+
+        </div>
+
+        <div class="curriculo-botoes">
+
+            <button
+            class="curriculo-btn"
+            onclick="visualizarCurriculo(${curriculo.id})">
+            Visualizar
+            </button>
+
+            <button
+            class="curriculo-btn"
+            onclick="excluirCurriculo(${curriculo.id})">
+            Excluir
+            </button>
+
+        </div>
+
+        `;
+
+        lista.appendChild(
+            item
+        );
+
+    });
+
+}
+
+function visualizarCurriculo(id){
+
+    const curriculo =
+        obterCurriculos()
+        .find(c=>c.id===id);
+
+    if(
+        curriculo &&
+        curriculo.arquivo
+    ){
+
+        window.open(
+            curriculo.arquivo,
+            "_blank"
+        );
+
+    }
+
+}
+
+function excluirCurriculo(id){
+
+    const lista =
+        obterCurriculos()
+        .filter(
+            c => c.id !== id
+        );
+
+    salvarCurriculos(
+        lista
+    );
+
+    renderizarCurriculos();
+
+}

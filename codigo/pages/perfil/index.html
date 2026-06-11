@@ -132,50 +132,43 @@
 
             <div class="perfil-divider"></div>
 
-            <div class="perfil-info-grid">
-              <div class="info-item">
-                <span class="info-rotulo">Login</span>
-                <span class="info-valor" id="display-login">–</span>
-              </div>
-              <div class="info-item">
-                <span class="info-rotulo">E-mail</span>
-                <span class="info-valor" id="display-email">–</span>
-              </div>
-              <div class="info-item" id="info-cnpj-wrap" style="display:none;">
-                <span class="info-rotulo">CNPJ</span>
-                <span class="info-valor" id="display-cnpj">–</span>
-              </div>
-              <div class="info-item" id="info-area-wrap" style="display:none;">
-                <span class="info-rotulo">Área de Atuação</span>
-                <span class="info-valor" id="display-area">–</span>
-              </div>
-              <div class="info-item" id="info-curso-wrap" style="display:none;">
-                <span class="info-rotulo">Curso</span>
-                <span class="info-valor" id="display-curso">–</span>
-              </div>
-              <div class="info-item" id="info-instituicao-wrap" style="display:none;">
-                <span class="info-rotulo">Instituição</span>
-                <span class="info-valor" id="display-instituicao">–</span>
-              </div>
-              <div class="info-item">
-                <span class="info-rotulo">Senha</span>
-                <span class="info-valor">••••••••</span>
-              </div>
-              <div class="info-item info-item--curriculo">
-                <span class="info-rotulo">Currículo</span>
-                <span class="info-valor" id="display-curriculo">Nenhum arquivo anexado</span>
-                <label class="btn-anexar" for="input-curriculo">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17,8 12,3 7,8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                  Anexar PDF
-                </label>
-                <button type="button" id="btn-remover-curriculo" class="btn-remover-curriculo" style="display:none">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><polyline points="3,6 5,6 21,6"/><path d="M19,6l-1,14H6L5,6"/><path d="M10,11v6"/><path d="M14,11v6"/><path d="M9,6V4h6v2"/></svg>
-                  Remover
-                </button>
-                <input type="file" id="input-curriculo" accept=".pdf,.doc,.docx" style="display:none" />
-              </div>
-            </div>
-          </div>
+            <div class="curriculos-card">
+
+  <div class="curriculos-header">
+
+    <div class="curriculos-titulo">
+      Meus Currículos
+    </div>
+
+    <div class="curriculos-acoes">
+
+      <label class="btn-curriculo">
+        <input
+          type="file"
+          id="input-curriculo"
+          accept=".pdf"
+          hidden
+        >
+        Anexar Currículo
+      </label>
+
+      <button
+        class="btn-curriculo"
+        id="btn-criar-curriculo"
+      >
+        Criar Currículo
+      </button>
+
+    </div>
+
+  </div>
+
+  <div
+    id="lista-curriculos"
+    class="lista-curriculos"
+  ></div>
+
+</div>
 
           <!-- Vagas Favoritas -->
           <div class="perfil-card" id="secao-favoritos">
