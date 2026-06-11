@@ -2,13 +2,16 @@
 
 Informações básicas do projeto.
 
-* **Projeto:** [NOME DO PROJETO]
-* **Repositório GitHub:** [LINK PARA O REPOSITÓRIO NO GITHUB]
+* **Projeto:** Estagi.ON
+* **Repositório GitHub:** https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti1-0427200-estagi-on.git
 * **Membros da equipe:**
 
-  * [Fulano](https://github.com/fulano) ⚠️ EXEMPLO ⚠️
-  * [Beltrano](https://github.com/beltrano) ⚠️ EXEMPLO ⚠️
-  * [Cicrano](https://github.com/cicrano) ⚠️ EXEMPLO ⚠️
+* Gustavo Albuquerque Lourenço Mattos de Castro 
+* Arthur Moraes Braga Araujo 
+* Enzo Fernandes Alcantra 
+* Juan Pedro Marques Faria
+* Arthur Gabriel de Oliveira Fonseca Santos
+* Pedro Arthur de Sena Ribeiro
 
 A documentação do projeto é estruturada da seguinte forma:
 
@@ -20,98 +23,91 @@ A documentação do projeto é estruturada da seguinte forma:
 6. Solução
 7. Referências Bibliográficas
 
-✅ [Documentação de Design Thinking (MIRO)](files/processo-dt.pdf)
+✅ [Documentação de Design Thinking (MIRO)](files/Miro.pdf)
 
 # Contexto
 
-Detalhes sobre o espaço de problema, os objetivos do projeto, sua justificativa e público-alvo.
+Estudantes universitários enfrentam dificuldades para encontrar vagas de estágio compatíveis com sua área, devido à dispersão de oportunidades em diferentes plataformas e a dificuldade de encontrar empresas realmente empenhadas em auxiliar a formação do universitário no mercado de trabalho. Do mesmo modo,empresas têm dificuldade em identificar candidatos adequados, enfrentando processos de divulgação limitados e triagem ineficiente.
+A aplicação será feita por meio de um aplicativo que intermediará o estagiário e a empresa.
 
 ## Problema
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+O problema central identificado está na ineficiência da conexão entre estudantes universitários e empresas no processo de estágio. Atualmente, as oportunidades estão dispersas em diversas plataformas, dificultando a busca por vagas alinhadas à área de formação dos estudantes. Além disso, muitas empresas enfrentam limitações na divulgação e na triagem de candidatos, o que compromete a identificação de perfis adequados. Como consequência, há um desalinhamento entre oferta e demanda, tornando o processo de recrutamento lento, pouco eficiente e insatisfatório para ambas as partes.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nesse momento você deve apresentar o problema que a sua aplicação deve resolver. No entanto, não é a hora de comentar sobre a aplicação. Descreva também o contexto em que essa aplicação será usada, se houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
->
-> **Orientações**:
->
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
 
 ## Objetivos
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+Objetivo do projeto:
+O objetivo geral deste trabalho é desenvolver um software capaz de melhorar a conexão entre estudantes universitários e empresas, buscando reduzir as dificuldades encontradas na busca e oferta de vagas de estágio.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
->
-> **Orientações**:
->
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+Objetivos específicos:
+Analisar as principais dificuldades enfrentadas por estudantes e empresas no processo de recrutamento de estagiários;
+Investigar como as plataformas digitais atuais lidam com a divulgação e seleção de vagas de estágio;
+Propor uma solução que otimize a correspondência entre perfis de candidatos e requisitos das empresas;
+Avaliar como a tecnologia pode tornar o processo de busca e seleção mais eficiente e acessível.
 
 ## Justificativa
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
->
-> O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
->
-> **Orientações**:
->
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+A motivação para desenvolver esta aplicação está na importância dos estágios para a formação acadêmica e profissional dos estudantes, além das dificuldades enfrentadas na busca por oportunidades adequadas
+Os objetivos específicos foram definidos com foco em compreender as principais falhas no processo atual de recrutamento e identificar formas de melhorar a correspondência entre candidatos e vagas, o aprofundamento nesses aspectos permite propor uma solução mais eficiente e alinhada às necessidades reais dos usuários.
 
 ## Público-Alvo
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva o mercado para o qual a solução está sendo desenvolvida, detalhando um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações hierárquicas, etc. Adicione informações sobre o público-alvo por meio de uma descrição textual ou por meio do mapa de stakeholders, ou como o grupo achar mais conveniente.
->
-> **Orientações**:
->
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+Os principais usuários são estudantes universitários e empresas. Os estudantes, em geral, possuem familiaridade no uso de aplicativos, redes sociais e plataformas online, buscam a praticidade, rapidez e clareza nas informações sobre vagas, além de uma experiência simples de candidatura.
+Já as empresas, representadas principalmente por profissionais de recursos humanos ou gestores, possuem maior experiência com processos seletivos e utilizam sistemas digitais para divulgação de vagas e triagem de candidatos, esses usuários demandam ferramentas que facilitem a organização, filtragem e análise de perfis.
 
 # Product Discovery
 
 ## Etapa de Entendimento
 
-**✳️✳️✳️ APRESENTE OS ARTEFATOS DA ETAPA  ✳️✳️✳️**
+![](images/matriz.csd.png)
+![](images/mapa.stackeholders.png.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nessa etapa, vamos trabalhar com a metdologia de Design Thinking para compreender com maior profundidade o problema a ser tratado. Nesse processo, vamos elaborar:
->
-> * **Matriz CSD**: também conhecida por Matriz de Alinhamento, é uma ferramenta utilizada no Design Thinking para organizar informações e facilitar o processo de tomada de decisão e solução de problemas;
-> * **Mapa de stakeholders**: ferramenta que nos permite compreender o grupo de pessoas e entidades que devemos estudar e conversar para entender mais sobre o problema
-> * **Entrevistas qualitativas**: série de entrevistas qualitativas para validar suposições e solucionar as dúvidas com as principais pessoas envolvidas;
-> * **Highlights de pesquisa**: um compilado do levantamento realizado por meio das entrevistas.
+1. Mapa de Stakeholders
+  O mapa organiza os envolvidos no ecossistema do projeto em três níveis de proximidade e influência:
+  Pessoas Fundamentais (Centro): São os usuários diretos e principais afetados pelo problema. No mapa, este grupo é composto por estudantes universitários e o empregador.
+  Pessoas Importantes (Círculo Intermediário): São entidades que facilitam ou dificultam a viabilidade da solução. Estão listados: faculdade, empresas e cursos.
+  Pessoas Influenciadoras (Círculo Externo): São órgãos ou contextos que devem ser consultados por questões regulatórias ou de mercado. Inclui: ministério do trabalho, opiniões públicas, indicação (networking) e rede social de vagas.
 
+2. Matriz de Alinhamento CSD
+Certezas (O que já sabemos)
+  A concorrência para vagas de entrada é extremamente alta.
+  Existem vagas de estágio que exigem experiência prévia irrealista.
+  A legislação exige vínculo ativo entre estagiário e instituição de ensino.
+  A maioria das empresas não fornece feedback aos candidatos reprovados.
+Suposições (O que achamos, mas não temos certeza)
+  Plataformas genéricas (como LinkedIn) geram ansiedade em alunos do início do curso.
+  Universitários têm dificuldade em criar currículos sem ter experiência profissional.
+  Pequenas e médias empresas (PMEs) precisam de processos de contratação rápidos e menos burocráticos.
+  Reforça-se a ideia de que a maioria das empresas não dá feedback.
+Dúvidas (O que ainda não sabemos)
+  Quais canais os estudantes mais usam para buscar vagas hoje?
+  O que os recrutadores realmente valorizam em quem não tem experiência?
+  Quais seriam os filtros essenciais para o sistema?
+  As empresas estariam dispostas a migrar para uma plataforma nova e exclusiva para universitários?
 ## Etapa de Definição
 
 ### Personas
 
-**✳️✳️✳️ APRESENTE OS DIAGRAMAS DE PERSONAS ✳️✳️✳️**
 
-![Exemplo de proposta de valor](images/exemplo-persona.png)
+![](images/Persona1.png)
+![](images/Persona2.png)
+![](images/Persona3.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Relacione as personas identificadas no seu projeto e os respectivos mapas de empatia. Lembre-se que você deve ser enumerar e descrever precisamente e de forma personalizada todos os principais envolvidos com a solução almeja.
->
-> **Orientações**:
->
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Criar personas (Hotmart)](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
+PERSONA 1: 
+Kaio Borges, 21 anos, é um estudante universitário que atualmente se encontra desempregado e busca sua primeira oportunidade de estágio. Possui perfil curioso, autodidata e proativo, além de boa comunicação e interesse em desenvolvimento pessoal e profissional.
+
+Seu principal objetivo é ingressar no mercado de trabalho por meio de um estágio que lhe permita adquirir experiência prática e desenvolver habilidades técnicas e comportamentais. No entanto, enfrenta dificuldades devido à exigência de experiência prévia e à dispersão das vagas em diferentes plataformas, o que torna o processo de busca confuso e ineficiente.
+
+PERSONA 2: 
+Flávia Martin, 34 anos, atua na área de Recursos Humanos e é responsável por processos de recrutamento e seleção em sua empresa. Possui perfil comunicador, exigente e cauteloso, prezando por eficiência e qualidade na contratação de novos talentos.
+
+Seu principal objetivo é atrair candidatos qualificados e estruturar programas de estágio que contribuam para o crescimento da empresa. Entretanto, enfrenta dificuldades relacionadas ao alto volume de currículos desalinhados com as vagas e à ineficiência dos métodos tradicionais de triagem.
+
+PERSONA 3: 
+Ricardo Mendes, 51 anos, é coordenador de carreiras e empregabilidade, com vasta experiência no acompanhamento de estudantes em sua inserção no mercado de trabalho. Possui perfil diplomático, empático e orientado a resultados.
+
+Seu principal objetivo é facilitar o acesso dos alunos a oportunidades de estágio de qualidade, além de acompanhar seu desenvolvimento profissional. Contudo, enfrenta desafios relacionados à falta de integração entre instituições de ensino e empresas, bem como à dificuldade de monitorar o progresso dos estudantes.
 
 # Product Design
 
@@ -121,31 +117,40 @@ Nesse momento, vamos transformar os insights e validações obtidos em soluçõe
 
 Com base na análise das personas foram identificadas as seguintes histórias de usuários:
 
-| EU COMO...`PERSONA` | QUERO/PRECISO ...`FUNCIONALIDADE`        | PARA ...`MOTIVO/VALOR`               |
-| --------------------- | ------------------------------------------ | -------------------------------------- |
-| Usuário do sistema   | Registrar minhas tarefas ⚠️ EXEMPLO ⚠️ | Não esquecer de fazê-las             |
-| Administrador         | Alterar permissões ⚠️ EXEMPLO ⚠️      | Permitir que possam administrar contas |
+![](images/Hist.usuario.jpg)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão das necessidades de cada persona. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
->
-> **Orientações**:
->
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
+1. Perfil de Coordenação
+Eu como: Coordenador de carreiras universitárias.
+Preciso de: Ter acesso a um banco de talentos com perfis completos dos alunos, incluindo projetos acadêmicos, habilidades e histórico de formação.
+Para: Indicar estudantes mais preparados às empresas e aumentar as chances de contratação dos universitários.
+
+2. Perfil de Empregabilidade
+Eu como: Responsável pela empregabilidade dos estudantes.
+Preciso de: Visualizar um dashboard com o progresso dos alunos nos processos seletivos de estágio.
+Para: Entender em qual etapa os candidatos estão e oferecer orientações para melhorar suas chances de aprovação.
+
+3. Perfil de Integração Institucional
+Eu como: Coordenador de carreiras da universidade.
+Preciso de: Uma plataforma que conecte diretamente empresas e universitários da instituição.
+Para: Facilitar a divulgação de vagas de estágio e aproximar o mercado de trabalho dos alunos.
 
 ## Proposta de Valor
 
-**✳️✳️✳️ APRESENTE O DIAGRAMA DA PROPOSTA DE VALOR PARA CADA PERSONA ✳️✳️✳️**
+![](images/prop.valor.1.png)
+![](images/prop.valor.2.png)
+![](images/prop.valor.3.png)
 
-##### Proposta de valor para Persona XPTO ⚠️ EXEMPLO ⚠️
+1. Kaio Borges (Estudante Universitário)
 
-![Exemplo de proposta de valor](images/exemplo-proposta-valor.png)
+A proposta de valor para Kaio Borges consiste em oferecer uma plataforma centralizada e intuitiva que simplifique a busca por estágios, eliminando a dispersão de vagas em múltiplos canais. O sistema utiliza mecanismos inteligentes de correspondência entre o perfil do estudante e os requisitos das vagas, aumentando significativamente suas chances de aprovação, mesmo sem experiência prévia. Além disso, proporciona maior transparência no processo seletivo, comunicação direta com recrutadores e um espaço para exposição de projetos acadêmicos, permitindo que o estudante demonstre seu potencial além do currículo tradicional.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> O mapa da proposta de valor é uma ferramenta que nos ajuda a definir qual tipo de produto ou serviço melhor atende às personas definidas anteriormente.
+2. Flávia Martin (Recrutadora / Empresa)
+
+Para Flávia Martin, a proposta de valor está na otimização do processo de recrutamento por meio de uma plataforma que automatiza a triagem de candidatos e melhora a precisão na seleção de perfis compatíveis com as vagas. O sistema reduz o volume de currículos irrelevantes ao aplicar filtros inteligentes e cruzamento de dados, permitindo decisões mais rápidas e assertivas. Além disso, oferece acesso a um banco qualificado de estudantes, facilitando a construção de programas de estágio mais eficientes e alinhados às necessidades da empresa, reduzindo custos e tempo de contratação.
+
+3. Ricardo Mendes (Coordenador Acadêmico)
+
+A proposta de valor para Ricardo Mendes baseia-se na integração entre universidade, estudantes e empresas, proporcionando uma ferramenta que facilita o acompanhamento da empregabilidade dos alunos e o fortalecimento de programas de carreira. A plataforma permite monitorar o desempenho dos estudantes, identificar oportunidades alinhadas ao perfil acadêmico e ampliar a conexão com o mercado de trabalho. Dessa forma, contribui para aumentar a taxa de inserção profissional dos alunos e fortalecer a reputação da instituição como formadora de talentos qualificados.
 
 ## Requisitos
 
@@ -153,33 +158,9 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 
 ### Requisitos Funcionais
 
-| ID     | Descrição do Requisito                                   | Prioridade |
-| ------ | ---------------------------------------------------------- | ---------- |
-| RF-001 | Permitir que o usuário cadastre tarefas ⚠️ EXEMPLO ⚠️ | ALTA       |
-| RF-002 | Emitir um relatório de tarefas no mês ⚠️ EXEMPLO ⚠️ | MÉDIA     |
 
 ### Requisitos não Funcionais
 
-| ID      | Descrição do Requisito                                                              | Prioridade |
-| ------- | ------------------------------------------------------------------------------------- | ---------- |
-| RNF-001 | O sistema deve ser responsivo para rodar em um dispositivos móvel ⚠️ EXEMPLO ⚠️ | MÉDIA     |
-| RNF-002 | Deve processar requisições do usuário em no máximo 3s ⚠️ EXEMPLO ⚠️          | BAIXA      |
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Os requisitos de um projeto são classificados em dois grupos:
->
-> - [Requisitos Funcionais (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
->   correspondem a uma funcionalidade que deve estar presente na plataforma (ex: cadastro de usuário).
-> - [Requisitos Não Funcionais (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
->   correspondem a uma característica técnica, seja de usabilidade, desempenho, confiabilidade, segurança ou outro (ex: suporte a dispositivos iOS e Android).
->
-> Lembre-se que cada requisito deve corresponder à uma e somente uma característica alvo da sua solução. Além disso, certifique-se de que todos os aspectos capturados nas Histórias de Usuário foram cobertos.
->
-> **Orientações**:
->
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
 
 ## Projeto de Interface
 
@@ -189,50 +170,48 @@ Artefatos relacionados com a interface e a interacão do usuário na proposta de
 
 Estes são os protótipos de telas do sistema.
 
-**✳️✳️✳️ COLOQUE AQUI OS PROTÓTIPOS DE TELAS COM TÍTULO E DESCRIÇÃO ✳️✳️✳️**
+Login: A porta de entrada do sistema. Possui um espaço para o logotipo, um texto motivacional à esquerda e, à direita, os campos de entrada para E-mail e Senha, além de botões para "Entrar" e "Criar Conta".
 
-##### TELA XPTO ⚠️ EXEMPLO ⚠️
+Home: A página principal de navegação. Apresenta uma barra lateral (sidebar) com itens de menu, uma barra de busca ou filtro no topo e uma área central organizada em cards que parecem listar as vagas disponíveis ou candidaturas recentes.
 
-Descrição para a tela XPTO
+Menu: Uma visão detalhada da navegação lateral. Contém seções como "Meu Perfil" e links rápidos para as funções principais do sistema, facilitando o acesso direto a diferentes módulos.
 
-![Exemplo de wireframe](images/exemplo-wireframe.png)
+Perfil: Área dedicada às informações do usuário. Inclui um espaço para foto de perfil, dados de contato ("Info") e campos para edição de biografia ou competências, permitindo que o aluno mantenha seu currículo atualizado.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Wireframes são protótipos das telas da aplicação usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante ao layout de elementos fundamentais na interface.
->
-> **Orientações**:
->
-> - [Ferramentas de Wireframes](https://rockcontent.com/blog/wireframes/)
-> - [Figma](https://www.figma.com/)
-> - [Adobe XD](https://www.adobe.com/br/products/xd.html#scroll)
-> - [MarvelApp](https://marvelapp.com/developers/documentation/tutorials/)
+Calendário: Uma tela focada em organização temporal. Exibe uma visualização em grade (estilo mensal ou semanal) para que o usuário acompanhe datas importantes, como prazos de processos seletivos ou entrevistas agendadas.
+
+Notícias: Um feed de atualizações. Organizado com uma área de destaque para a notícia principal e uma lista lateral ou inferior com tópicos relevantes sobre o mercado de trabalho e dicas de carreira.
+
+Mensagens: O canal de comunicação direta. Possui uma lista de conversas à esquerda e a janela de chat à direita, permitindo que o estudante interaja com recrutadores ou coordenadores.
+
+Dashboard: Uma central de controle visual. Focada em métricas e status, utiliza elementos gráficos e resumos para mostrar o progresso das candidaturas, visualizações de perfil e outras estatísticas relevantes para o usuário.
+
+![](images/wireframe1.jpeg)
+![](images/wireframe2.jpeg)
+
 
 ### User Flow
 
-**✳️✳️✳️ COLOQUE AQUI O DIAGRAMA DE FLUXO DE TELAS ✳️✳️✳️**
 
-![Exemplo de fluxo de telas](images/exemplo-userflow.png)
+![](images/userflow.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapear todo fluxo de telas do site ou app. Essa técnica funciona para alinhar os caminhos e as possíveis ações que o usuário pode fazer junto com os membros de sua equipe.
->
-> **Orientações**:
->
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-> - [Top 25 User Flow Tools &amp; Templates for Smooth](https://www.mockplus.com/blog/post/user-flow-tools)
+1. Acesso e Autenticação
+  O usuário tem dois caminhos primários: realizar o Login (caso já possua cadastro) ou Criar Conta. Ambas as ações convergem para o Menu principal, que funciona como o hub central de acesso após a autenticação.
+
+2. Navegação e Interação
+  A partir do Menu, o usuário entra no ecossistema de funcionalidades da plataforma. O fluxo demonstra uma estrutura de Navegação entre telas altamente conectada, permitindo que o estudante transite livremente entre os módulos centrais:
+  Dashboard: Para visão geral de progresso.
+  Notícias: Para atualização de mercado.
+  Calendário: Para gestão de prazos e entrevistas.
+  Mensagens: Para comunicação.
+  Perfil: Para gestão de dados pessoais e currículo.
+
+3. Encerramento
+  O fluxo é cíclico e seguro. Independente da tela em que o usuário esteja (Dashboard, Notícias, etc.), ele pode optar pelo Logout. Essa ação finaliza a sessão ativa e redireciona o usuário de volta à Tela Inicial, fechando o ciclo de uso da aplicação.
 
 ### Protótipo Interativo
 
-**✳️✳️✳️ COLOQUE AQUI UM IFRAME COM SEU PROTÓTIPO INTERATIVO ✳️✳️✳️**
-
-✅ [Protótipo Interativo (MarvelApp)](https://marvelapp.com/prototype/4hd6091?emb=1&iosapp=false&frameless=false)  ⚠️ EXEMPLO ⚠️
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Um protótipo interativo apresenta o projeto de interfaces e permite ao usuário navegar pelas funcionalidades como se estivesse lidando com o software pronto. Utilize as mesmas ferramentas de construção de wireframes para montagem do seu protótipo interativo. Inclua o link para o protótipo interativo do projeto.
+![Protóripo interativo](images/Protótipo-interativo.jpeg)
 
 # Metodologia
 
@@ -242,38 +221,22 @@ Detalhes sobre a organização do grupo e o ferramental empregado.
 
 Relação de ferramentas empregadas pelo grupo durante o projeto.
 
-| Ambiente                    | Plataforma | Link de acesso                                     |
-| --------------------------- | ---------- | -------------------------------------------------- |
-| Processo de Design Thinking | Miro       | https://miro.com/XXXXXXX ⚠️ EXEMPLO ⚠️        |
-| Repositório de código     | GitHub     | https://github.com/XXXXXXX ⚠️ EXEMPLO ⚠️      |
-| Hospedagem do site          | Render     | https://site.render.com/XXXXXXX ⚠️ EXEMPLO ⚠️ |
-| Protótipo Interativo       | MarvelApp  | https://marvelapp.com/XXXXXXX ⚠️ EXEMPLO ⚠️   |
-|                             |            |                                                    |
+Processo de Deisgn Thinking: https://miro.com/pt/
+O Miro é uma plataforma de lousa virtual (whiteboard) que permite a colaboração em tempo real. No contexto do Design Thinking, ele funciona como o espaço central para o brainstorming e a estruturação de ideias.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Liste as ferramentas empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível. Inclua itens como: (1) Editor de código, (2) )ferramentas de comunicação, (3) )ferramentas de diagramação, (4) )plataformas de hospedagem, entre outras.
+Repositório de código: https://github.com/
+O GitHub é uma plataforma de hospedagem de código-fonte que utiliza o sistema de controle de versões Git. Ele serve como o repositório oficial do projeto, onde os arquivos de HTML, CSS e Python ficam armazenados com segurança.
+
+Protótipo Interativo: https://figma.com/
+O Figma é uma ferramenta de design de interface (UI) e experiência do usuário (UX). Ele é utilizado para transformar aqueles esboços manuais (wireframes) em uma versão digital de alta fidelidade.
 
 ## Gerenciamento do Projeto
 
 Divisão de papéis no grupo e apresentação da estrutura da ferramenta de controle de tarefas (Kanban).
 
-![Exemplo de Kanban](images/exemplo-kanban.png)
+![Kaban](images/Gerenciamento.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nesta parte do documento, você deve apresentar  o processo de trabalho baseado nas metodologias ágeis, a divisão de papéis e tarefas, as ferramentas empregadas e como foi realizada a gestão de configuração do projeto via GitHub.
->
-> Coloque detalhes sobre o processo de Design Thinking e a implementação do Framework Scrum seguido pelo grupo. O grupo poderá fazer uso de ferramentas on-line para acompanhar o andamento do projeto, a execução das tarefas e o status de desenvolvimento da solução.
->
-> **Orientações**:
->
-> - [Sobre Projects - GitHub Docs](https://docs.github.com/pt/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
-> - [Gestão de projetos com GitHub | balta.io](https://balta.io/blog/gestao-de-projetos-com-github)
-> - [(460) GitHub Projects - YouTube](https://www.youtube.com/playlist?list=PLiO7XHcmTsldZR93nkTFmmWbCEVF_8F5H)
-> - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
-
+O processo de Design Thinking foi aplicado nas etapas iniciais do projeto, com foco na compreensão do problema e das necessidades dos usuários,foram realizadas atividades de empatia e definição do problema, buscando entender as dificuldades enfrentadas por estudantes e empresas no contexto de busca por estágios. Por fim, foram levantadas ideias de solução e estruturada uma proposta inicial.
 # Solução Implementada
 
 Esta seção apresenta todos os detalhes da solução criada no projeto.
@@ -385,13 +348,6 @@ Esta seção apresenta os módulos e APIs utilizados na solução
 
 As referências utilizadas no trabalho foram:
 
-* SOBRENOME, Nome do autor. Título da obra. 8. ed. Cidade: Editora, 2000. 287 p ⚠️ EXEMPLO ⚠️
+Linkedin: [](https://www.linkedin.com/)
+O LinkedIn é a rede social profissional mais popular do mundo, com diversos recursos para conectar trabalhadores que buscam emprego, a empresas que anunciam vagas.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Inclua todas as referências (livros, artigos, sites, etc) utilizados no desenvolvimento do trabalho.
->
-> **Orientações**:
->
-> - [Formato ABNT](https://www.normastecnicas.com/abnt/trabalhos-academicos/referencias/)
-> - [Referências Bibliográficas da ABNT](https://comunidade.rockcontent.com/referencia-bibliografica-abnt/)
