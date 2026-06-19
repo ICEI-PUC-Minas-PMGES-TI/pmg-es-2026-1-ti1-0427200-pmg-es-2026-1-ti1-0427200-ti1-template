@@ -2,13 +2,17 @@
 
 Informações básicas do projeto.
 
-* **Projeto:** [NOME DO PROJETO]
-* **Repositório GitHub:** [LINK PARA O REPOSITÓRIO NO GITHUB]
+* **Projeto:** ConectaPlus
+* **Repositório GitHub:** https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti1-0427200-devconnect-2.git
 * **Membros da equipe:**
 
-  * [Fulano](https://github.com/fulano) ⚠️ EXEMPLO ⚠️
-  * [Beltrano](https://github.com/beltrano) ⚠️ EXEMPLO ⚠️
-  * [Cicrano](https://github.com/cicrano) ⚠️ EXEMPLO ⚠️
+* Luís Fernando de Sousa Dias
+* Bernardo Arruda Leite
+* Daniel Oliveira de Menezes 
+* Erick Calixto David Silva
+* Larissa Fineli
+* Fernando de Oliveira Palheiros
+* Tais Ribeiro Pereira Dias
 
 A documentação do projeto é estruturada da seguinte forma:
 
@@ -20,132 +24,116 @@ A documentação do projeto é estruturada da seguinte forma:
 6. Solução
 7. Referências Bibliográficas
 
-✅ [Documentação de Design Thinking (MIRO)](files/processo-dt.pdf)
+![Documentação de Design Thinking (MIRO)](images/desingthinking.png)
 
 # Contexto
 
-Detalhes sobre o espaço de problema, os objetivos do projeto, sua justificativa e público-alvo.
 
 ## Problema
-
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nesse momento você deve apresentar o problema que a sua aplicação deve resolver. No entanto, não é a hora de comentar sobre a aplicação. Descreva também o contexto em que essa aplicação será usada, se houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
->
-> **Orientações**:
->
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+A realização de doações ainda apresenta dificuldades, principalmente quando se trata de doar diretamente para pessoas, organizações não governamentais (ONGs) ou campanhas solidárias, como vaquinhas. Muitas vezes, os doadores enfrentam insegurança quanto à confiabilidade dessas ações, além da falta de praticidade no processo.
+Esse cenário gera barreiras que dificultam a conexão entre quem deseja ajudar e quem realmente precisa de apoio, tornando o processo menos eficiente e acessível.
 
 ## Objetivos
+O objetivo geral deste trabalho é desenvolver uma aplicação que facilite o processo de doações e aumente a confiabilidade entre doadores e beneficiários. Dessa forma, doações como arrecadação de roupas, alimentos, contribuições financeiras (vaquinhas) e apoio a ONGs de diversos segmentos serão realizadas de maneira mais simples, segura e eficiente, ampliando o alcance da ajuda a pessoas em situação de vulnerabilidade.
+Como objetivos específicos, destacam-se:
+-Desenvolver um sistema que conecte doadores a instituições e pessoas que necessitam de ajuda, de forma organizada e acessível;
+-Implementar mecanismos que garantam a transparência e a confiabilidade das doações realizadas na plataforma;
+-Facilitar o acompanhamento das doações, permitindo que os usuários visualizem o impacto de suas contribuições. 
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
->
-> **Orientações**:
->
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
 
 ## Justificativa
+A realização de doações tem apresentado um declínio ao longo do tempo. De acordo com informações do site nossacausa.com, embora a solidariedade aumente em períodos de crise, a prática de doações contínuas ainda representa um desafio significativo. Entre os indivíduos que não realizam doações, destacam-se como principais barreiras a falta de recursos financeiros e, principalmente, a desconfiança em relação à forma como o dinheiro é utilizado pelas organizações.
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+Esse cenário impacta diretamente pessoas em situação de vulnerabilidade e instituições (ONGs) que dependem dessas contribuições para manter suas atividades. A ausência de transparência e de mecanismos confiáveis reduz o engajamento dos doadores, agravando ainda mais o problema.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
->
-> O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
->
-> **Orientações**:
->
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Diante disso, o desenvolvimento de uma aplicação digital se justifica como uma alternativa para minimizar essas barreiras. A proposta busca aumentar a confiabilidade, a transparência e a praticidade no processo de doação, facilitando a conexão entre doadores e instituições. Assim, a aplicação pretende contribuir para o aumento do volume de doações e para a melhoria do apoio a pessoas que necessitam de assistência.
 
 ## Público-Alvo
+Mercado: A solução proposta está inserida no mercado de tecnologia voltada ao impacto social, mais especificamente no segmento de plataformas digitais de doações. Esse mercado busca conectar pessoas dispostas a ajudar com indivíduos ou instituições que necessitam de apoio, utilizando a tecnologia para tornar o processo mais acessível, seguro e transparente.
 
-**✳️✳️✳️ COLOQUE AQUI O SEU TEXTO ✳️✳️✳️**
+Público-Alvo: O público-alvo da aplicação é composto por pessoas e organizações que se identificam com causas sociais e desejam participar de ações solidárias. O sistema é voltado principalmente para indivíduos que querem doar de forma prática e confiável, além de instituições que necessitam de meios eficientes para arrecadar recursos.
+Exemplo: pessoas que desejam contribuir com dinheiro, roupas ou alimentos, e ONGs que promovem campanhas sociais.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Descreva o mercado para o qual a solução está sendo desenvolvida, detalhando um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações hierárquicas, etc. Adicione informações sobre o público-alvo por meio de uma descrição textual ou por meio do mapa de stakeholders, ou como o grupo achar mais conveniente.
->
-> **Orientações**:
->
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+Perfis de Usuários:
+Doadores: são pessoas com conhecimento básico a intermediário em tecnologia, acostumadas ao uso de smartphones e aplicativos. Buscam praticidade, segurança e transparência ao realizar doações, principalmente financeiras, além de desejarem acompanhar o destino de suas contribuições.
+Exemplo: um usuário que realiza doações online para campanhas ou vaquinhas solidárias.
+
+ONGs e Instituições: Apresentam níveis variados de conhecimento tecnológico, desde equipes estruturadas até organizações com pouca experiência digital. Utilizam a plataforma para cadastrar campanhas, gerenciar doações e prestar contas aos doadores, necessitando de um sistema simples e acessível.
+Exemplo: uma ONG que organiza arrecadação de alimentos ou roupas para comunidades carentes.
+
+Beneficiários: São pessoas em situação de vulnerabilidade que recebem as doações. Em geral, possuem acesso limitado à tecnologia e dependem das instituições para intermediar o recebimento dos recursos, embora alguns possam utilizar diretamente a plataforma.
+Exemplo: famílias de baixa renda que recebem cestas básicas ou apoio financeiro por meio de campanhas.
+
+## Etapa de Entendimento
+A prática de doações no Brasil apresenta um cenário relevante, porém desafiador. Segundo a CNN Brasil (2022), cerca de 84% dos brasileiros já realizaram algum tipo de doação, evidenciando o potencial solidário da população.
+
+Apesar disso, a continuidade dessas doações é limitada. De acordo com a Nossa Causa (2024), a falta de confiança nas instituições é uma das principais barreiras, levando muitos doadores a se tornarem mais cautelosos. Além disso, as doações tendem a ser irregulares, já que muitos usuários buscam informações antes de contribuir.
+
+Paralelamente, uma parcela significativa da população vive em situação de vulnerabilidade e depende dessas doações para suprir necessidades básicas. Nesse contexto, torna-se necessária a criação de soluções tecnológicas que aumentem a transparência e facilitem a conexão entre doadores, instituições e beneficiários.
+
+
+
 
 # Product Discovery
 
 ## Etapa de Entendimento
 
-**✳️✳️✳️ APRESENTE OS ARTEFATOS DA ETAPA  ✳️✳️✳️**
+![Matriz CSD:](images/matrizcsd.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nessa etapa, vamos trabalhar com a metdologia de Design Thinking para compreender com maior profundidade o problema a ser tratado. Nesse processo, vamos elaborar:
->
-> * **Matriz CSD**: também conhecida por Matriz de Alinhamento, é uma ferramenta utilizada no Design Thinking para organizar informações e facilitar o processo de tomada de decisão e solução de problemas;
-> * **Mapa de stakeholders**: ferramenta que nos permite compreender o grupo de pessoas e entidades que devemos estudar e conversar para entender mais sobre o problema
-> * **Entrevistas qualitativas**: série de entrevistas qualitativas para validar suposições e solucionar as dúvidas com as principais pessoas envolvidas;
-> * **Highlights de pesquisa**: um compilado do levantamento realizado por meio das entrevistas.
+![Mapa de stakeholders:](images/stakeholders.png)
+
+## Pesquisa de entendimento
+Pesquisas mostram que as doações no Brasil vêm crescendo e atingem valores altos, mas não acontecem de forma constante ao longo do tempo. Segundo dados da plataforma Nossa Causa, grande parte das contribuições ocorre em momentos de crise, como desastres naturais ou emergências, quando há maior mobilização da sociedade. No entanto, fora desses períodos, o volume de doações tende a diminuir, o que dificulta a continuidade de projetos sociais.
+Além disso, o comportamento do doador brasileiro mudou: as pessoas estão mais criteriosas e informadas, buscando entender melhor para onde o dinheiro será destinado antes de contribuir. Apesar disso, a falta de confiança ainda é uma das principais barreiras. Apenas uma pequena parcela da população acredita plenamente nas ONGs, e muitos deixam de doar após notícias negativas ou suspeitas de má gestão.
+Outro desafio importante está na própria estrutura das organizações. Muitas ONGs operam com poucos recursos e dependem diretamente de doações, o que dificulta a manutenção de projetos a longo prazo. Ao mesmo tempo, a demanda por ajuda só cresce, impulsionada por problemas sociais como pobreza, fome e desigualdade, que atingem milhões de brasileiros
+Diante desse cenário, as pessoas mais impactadas são aquelas em situação de vulnerabilidade, que dependem dessas iniciativas para acesso a alimentos, abrigo, educação e apoio básico. Quando as doações não são constantes ou diminuem, esses grupos acabam sendo diretamente prejudicados.
+
+
 
 ## Etapa de Definição
 
 ### Personas
 
-**✳️✳️✳️ APRESENTE OS DIAGRAMAS DE PERSONAS ✳️✳️✳️**
 
-![Exemplo de proposta de valor](images/exemplo-persona.png)
+![Persona1](images/persona1.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Relacione as personas identificadas no seu projeto e os respectivos mapas de empatia. Lembre-se que você deve ser enumerar e descrever precisamente e de forma personalizada todos os principais envolvidos com a solução almeja.
->
-> **Orientações**:
->
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Criar personas (Hotmart)](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
+![Persona1](images/persona2.png)
+
+![Persona1](images/persona3.png)
+
 
 # Product Design
 
-Nesse momento, vamos transformar os insights e validações obtidos em soluções tangíveis e utilizáveis. Essa fase envolve a definição de uma proposta de valor, detalhando a prioridade de cada ideia e a consequente criação de wireframes, mockups e protótipos de alta fidelidade, que detalham a interface e a experiência do usuário.
 
 ## Histórias de Usuários
 
-Com base na análise das personas foram identificadas as seguintes histórias de usuários:
+1-Como doador, preciso encontrar projetos sociais próximos, para ajudar as pessoas da minha região.
 
-| EU COMO...`PERSONA` | QUERO/PRECISO ...`FUNCIONALIDADE`        | PARA ...`MOTIVO/VALOR`               |
-| --------------------- | ------------------------------------------ | -------------------------------------- |
-| Usuário do sistema   | Registrar minhas tarefas ⚠️ EXEMPLO ⚠️ | Não esquecer de fazê-las             |
-| Administrador         | Alterar permissões ⚠️ EXEMPLO ⚠️      | Permitir que possam administrar contas |
+2-Como vítima de uma enchente, preciso de um meio seguro para realizar uma vaquinha, para conseguir reconstruir minha casa.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão das necessidades de cada persona. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
->
-> **Orientações**:
->
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
+3-Como ONG, preciso de um local para divulgar e ampliar o alcance das minhas ações, para conseguir arrecadar dinheiro e ajudar pessoas.
+
+4-Como pessoa necessitada, preciso de um aplicativo acessível e intuitivo, para encontrar pontos de doação e pessoas que possam me ajudar.
+
+5-Como doador, preciso ver avaliações das ONGs, para garantir que minha doação será bem utilizada.
+
+6-Como ONG, preciso de uma maneira de encontrar mais pessoas necessitadas, para poder ajudá-las da melhor forma possível, seja com alimentos, roupas ou outros recursos.
+
+7-Como doador, preciso escolher o tipo de doação (dinheiro, alimento, roupa), para ajudar da forma que eu puder.
+
+8-Como pessoa necessitada, preciso de uma forma de pedir doações de material escolar, para que meu filho tenha os materiais necessários para ir à escola.
+
+9-Como vítima de um acidente, preciso realizar uma vaquinha de forma rápida e segura, para pagar uma cirurgia.
+
 
 ## Proposta de Valor
 
-**✳️✳️✳️ APRESENTE O DIAGRAMA DA PROPOSTA DE VALOR PARA CADA PERSONA ✳️✳️✳️**
+![Valor persona1](images/valorpersona1.png)
 
-##### Proposta de valor para Persona XPTO ⚠️ EXEMPLO ⚠️
+![Valor persona2](images/valorpersona2.png)
 
-![Exemplo de proposta de valor](images/exemplo-proposta-valor.png)
+![Valor persona3](images/valorpersona3.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> O mapa da proposta de valor é uma ferramenta que nos ajuda a definir qual tipo de produto ou serviço melhor atende às personas definidas anteriormente.
 
 ## Requisitos
 
@@ -183,96 +171,72 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 
 ## Projeto de Interface
 
-Artefatos relacionados com a interface e a interacão do usuário na proposta de solução.
 
 ### Wireframes
 
-Estes são os protótipos de telas do sistema.
 
-**✳️✳️✳️ COLOQUE AQUI OS PROTÓTIPOS DE TELAS COM TÍTULO E DESCRIÇÃO ✳️✳️✳️**
+Link wireframe feito no figma:https://www.figma.com/design/o51VD9pVx5BRzSMtVlPGFM/Sem-t%C3%ADtulo--c%C3%B3pia-?node-id=0-1&t=DsZM3jxwi1H6cR55-1
 
-##### TELA XPTO ⚠️ EXEMPLO ⚠️
 
-Descrição para a tela XPTO
-
-![Exemplo de wireframe](images/exemplo-wireframe.png)
-
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Wireframes são protótipos das telas da aplicação usados em design de interface para sugerir a estrutura de um site web e seu relacionamentos entre suas páginas. Um wireframe web é uma ilustração semelhante ao layout de elementos fundamentais na interface.
->
-> **Orientações**:
->
-> - [Ferramentas de Wireframes](https://rockcontent.com/blog/wireframes/)
-> - [Figma](https://www.figma.com/)
-> - [Adobe XD](https://www.adobe.com/br/products/xd.html#scroll)
-> - [MarvelApp](https://marvelapp.com/developers/documentation/tutorials/)
 
 ### User Flow
 
-**✳️✳️✳️ COLOQUE AQUI O DIAGRAMA DE FLUXO DE TELAS ✳️✳️✳️**
 
-![Exemplo de fluxo de telas](images/exemplo-userflow.png)
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor mapear todo fluxo de telas do site ou app. Essa técnica funciona para alinhar os caminhos e as possíveis ações que o usuário pode fazer junto com os membros de sua equipe.
->
-> **Orientações**:
->
-> - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
-> - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
-> - [Top 25 User Flow Tools &amp; Templates for Smooth](https://www.mockplus.com/blog/post/user-flow-tools)
+![Userflow](images/userflow.png)
+
+
+
 
 ### Protótipo Interativo
 
-**✳️✳️✳️ COLOQUE AQUI UM IFRAME COM SEU PROTÓTIPO INTERATIVO ✳️✳️✳️**
 
-✅ [Protótipo Interativo (MarvelApp)](https://marvelapp.com/prototype/4hd6091?emb=1&iosapp=false&frameless=false)  ⚠️ EXEMPLO ⚠️
+ [Protótipo Interativo (Figma)](https://www.figma.com/proto/6Sr3SsCDFay15DySpWLEMa/Sem-t%C3%ADtulo?node-id=1-1934&p=f&t=GY7HPRstz0mHn3M0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1934) 
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Um protótipo interativo apresenta o projeto de interfaces e permite ao usuário navegar pelas funcionalidades como se estivesse lidando com o software pronto. Utilize as mesmas ferramentas de construção de wireframes para montagem do seu protótipo interativo. Inclua o link para o protótipo interativo do projeto.
 
 # Metodologia
 
-Detalhes sobre a organização do grupo e o ferramental empregado.
 
 ## Ferramentas
+Linguagens:HTML,CSS e JavaScript  
 
-Relação de ferramentas empregadas pelo grupo durante o projeto.
+Editor de código: Visual Studio Code.
 
-| Ambiente                    | Plataforma | Link de acesso                                     |
-| --------------------------- | ---------- | -------------------------------------------------- |
-| Processo de Design Thinking | Miro       | https://miro.com/XXXXXXX ⚠️ EXEMPLO ⚠️        |
-| Repositório de código     | GitHub     | https://github.com/XXXXXXX ⚠️ EXEMPLO ⚠️      |
-| Hospedagem do site          | Render     | https://site.render.com/XXXXXXX ⚠️ EXEMPLO ⚠️ |
-| Protótipo Interativo       | MarvelApp  | https://marvelapp.com/XXXXXXX ⚠️ EXEMPLO ⚠️   |
-|                             |            |                                                    |
+Comunicação: WhatsApp.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Liste as ferramentas empregadas no desenvolvimento do projeto, justificando a escolha delas, sempre que possível. Inclua itens como: (1) Editor de código, (2) )ferramentas de comunicação, (3) )ferramentas de diagramação, (4) )plataformas de hospedagem, entre outras.
+Versionamento e repositório: GitHub, utilizado para controle de versões e armazenamento do projeto.
+
+Processo de Design Thinking: Miro.
+
+Wireframes e protótipos: Figma.
+
 
 ## Gerenciamento do Projeto
 
-Divisão de papéis no grupo e apresentação da estrutura da ferramenta de controle de tarefas (Kanban).
+Divisão de papéis:
+ Luís Fernando de Sousa Dias:Criação do protótipo interativo e documentação
+ Bernardo Arruda Leite:Criação de wireframes
+ Daniel Oliveira de Menezes :Criação de slides para apresentação
+ Erick Calixto David Silva:Criação de wireframes
+ Larissa Fineli:Criação do fluxograma
+ Fernando de Oliveira Palheiros:Criação do fluxograma
+ Tais Ribeiro Pereira Dias:Criação de slides para apresentação
 
-![Exemplo de Kanban](images/exemplo-kanban.png)
+Backlog: Codificação do projeto
+A Fazer:
+Em Andamento:Divisão do papéis na apresentação
+Concluído: Matriz CSD, Mapa de Stakeholders, Personas, Proposta de Valor, Wireframe, Fluxo de Telas, Documentação.
 
-> ⚠️ **APAGUE ESSA PARTE ANTES DE ENTREGAR SEU TRABALHO**
->
-> Nesta parte do documento, você deve apresentar  o processo de trabalho baseado nas metodologias ágeis, a divisão de papéis e tarefas, as ferramentas empregadas e como foi realizada a gestão de configuração do projeto via GitHub.
->
-> Coloque detalhes sobre o processo de Design Thinking e a implementação do Framework Scrum seguido pelo grupo. O grupo poderá fazer uso de ferramentas on-line para acompanhar o andamento do projeto, a execução das tarefas e o status de desenvolvimento da solução.
->
-> **Orientações**:
->
-> - [Sobre Projects - GitHub Docs](https://docs.github.com/pt/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
-> - [Gestão de projetos com GitHub | balta.io](https://balta.io/blog/gestao-de-projetos-com-github)
-> - [(460) GitHub Projects - YouTube](https://www.youtube.com/playlist?list=PLiO7XHcmTsldZR93nkTFmmWbCEVF_8F5H)
-> - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
+## Referências Bibliográficas
+Nossa Causa
+IDIS
+GIFE
+CNN Brasil
+Belém.com.br
+HAJA ONG
+G1
+
+
 
 # Solução Implementada
 
