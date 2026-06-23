@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
+@import url("./sidebar.css");
+:root {
+  --primary-color: #06b9fc;
+  --primary-hover: #0598ce;
+  --secondary-color: #1e293b;
+
+  --bg-light: #f8fafc;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+
+  --chat-bg-me: #06b9fc;
+  --chat-text-me: #ffffff;
+  --chat-bg-other: #e2e8f0;
+  --chat-text-other: #0f172a;
+
+  --color-bg: #f8fafc;
+  --color-surface: #ffffff;
+
+  --color-text-main: #0f172a;
+  --color-text-light: #64748b;
+
+  --color-primary: #06b9fc;
+  --color-primary-dark: #0598ce;
+  --color-secondary: #1e293b;
+
+  --font-family-base: "Inter", system-ui, -apple-system, sans-serif;
+
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg:
+    0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+  --radius-md: 12px;
+  --radius-lg: 16px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+.input-erro{
+
+border:
+
+1px solid #ef4444
+!important;
+
+box-shadow:
+
+0 0 0 3px
+
+rgba(
+239,
+68,
+68,
+.15
+);
+
+}
+
+
+
+.erro-texto{
+
+display:block;
+
+margin-top:6px;
+
+font-size:12px;
+
+font-family:
+"DM Sans";
+
+color:
+
+#ef4444;
+
+}
