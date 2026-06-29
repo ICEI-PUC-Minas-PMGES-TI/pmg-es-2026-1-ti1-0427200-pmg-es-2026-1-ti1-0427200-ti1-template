@@ -1,0 +1,34 @@
+.uploads-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.message {
+  margin: 6px 0 0;
+  color: var(--text-soft);
+  font-weight: 700;
+}
+
+.uploads-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 920px;
+}
+
+.uploads-table td span {
+  color: var(--text-soft);
+  font-size: 14px;
+}
+
+.action-button {
+  padding: 10px 12px;
+}
+
+@media (max-width: 760px) {
+  .uploads-header {
+    display: grid;
+  }
+}

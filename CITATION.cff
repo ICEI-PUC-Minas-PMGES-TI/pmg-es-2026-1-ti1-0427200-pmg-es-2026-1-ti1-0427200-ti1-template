@@ -1,31 +1,37 @@
 cff-version: 1.0.1
 message: Please cite this software using these metadata.
-title: 
+title: Guardiões da Fauna
 authors:
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names: 
-  - family-names: 
-    given-names:
+  - family-names: Rodrigues
+    given-names: Fernando
+  - family-names: Santana
+    given-names: Ricardo
+  - family-names: Faria
+    given-names: Taccio
+  - family-names: Reis
+    given-names: Pietro
+  - family-names: Lucca
+    given-names: Lourenço
   - name-suffix: Professor
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
+    family-names: Maia Filho
+    given-names: Danilo de Quadros
   - name-suffix: Professor
     affiliation: PUC Minas
-    family-names: 
-    given-names: 
-keywords:
-  - 
-  - 
-repository-code: 
+    family-names: de Faria Barros
+    given-names: Diego Augusto
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Silva Jandre
+    given-names: Carolina rhaian
+keywords:       
+  - conservação ambiental
+  - onça-pintada
+  - monitoramento de fauna
+  - sensores
+  - GPS
+  - biodiversidade
+repository-code: https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2026-1-ti1-0427200-guardioesdafauna
 license: CC-BY-4.0
 version: 1.0.0
-date-released: 2022-07-14
+date-released: 2026-05-24
