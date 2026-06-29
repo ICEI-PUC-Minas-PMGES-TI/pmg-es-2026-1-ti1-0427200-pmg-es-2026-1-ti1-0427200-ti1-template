@@ -1,14 +1,14 @@
 {
   "usuarios": [
     {
-      "id": 1,
+      "id": "1",
       "login": "admin",
       "senha": "123",
       "nome": "Administrador do Sistema",
       "email": "admin@abc.com"
     },
     {
-      "id": 2,
+      "id": "2",
       "login": "user",
       "senha": "123",
       "nome": "Usuario Comum",
@@ -19,7 +19,308 @@
       "senha": "123",
       "nome": "Rommel",
       "email": "rommel@gmail.com",
-      "id": 3
+      "id": "3"
+    },
+    {
+      "login": "fernando",
+      "senha": "senha1",
+      "nome": "Fernando Rodrigues",
+      "email": "fernando@test.com",
+      "id": "Uf2fk2h"
+    },
+    {
+      "login": "fernandortec",
+      "senha": "123",
+      "nome": "Fernando Rodrigues",
+      "email": "fernando@gmail.com",
+      "id": "drBOMGS"
+    },
+    {
+      "login": "fernandortec2",
+      "senha": "123",
+      "nome": "Fernando R",
+      "email": "fernandortec2@gmail.com",
+      "id": "3LTvGqO"
     }
-  ]
+  ],
+  "cameras": [
+    {
+      "identifier": "CAM-0003",
+      "nickname": "Câmera Savassi",
+      "latitude": -19.9351186,
+      "longitude": -43.9390234,
+      "installationDate": "2026-04-21",
+      "batteryLifeSpanInWeeks": "3",
+      "id": "fjLe2tpEajs"
+    },
+    {
+      "identifier": "CAM-0004",
+      "nickname": "Câmera Centro",
+      "latitude": -19.9196219,
+      "longitude": -43.9448197,
+      "installationDate": "2026-04-22",
+      "batteryLifeSpanInWeeks": "6",
+      "id": "AaQQ2oCfhGE"
+    },
+    {
+      "identifier": "identificador único",
+      "nickname": "teste câmera",
+      "latitude": "-13",
+      "longitude": "40",
+      "batteryLifeSpanInWeeks": "90",
+      "installationDate": "2026-05-07",
+      "id": "TYdQh8K-1b4"
+    },
+    {
+      "identifier": "identificador-teste",
+      "nickname": "ponto-norte",
+      "latitude": "19",
+      "longitude": "-42",
+      "batteryLifeSpanInWeeks": "12",
+      "installationDate": "2026-05-14",
+      "id": "eGWcXSWOqOU"
+    },
+    {
+      "identifier": "new camera",
+      "nickname": "new camera teste",
+      "latitude": "19.8783",
+      "longitude": "43.978827631",
+      "batteryLifeSpanInWeeks": "12",
+      "installationDate": "2026-05-02",
+      "id": "SCLEXkm0XE0"
+    },
+    {
+      "identifier": "new camera ",
+      "nickname": "camera 20020",
+      "latitude": 90,
+      "longitude": 180,
+      "batteryLifeSpanInWeeks": "10",
+      "installationDate": "2026-05-12",
+      "id": "FRck0toobQI"
+    },
+    {
+      "identifier": "ID-0010",
+      "nickname": "Ponto Pampulh",
+      "latitude": 19.8732,
+      "longitude": -43.727123,
+      "batteryLifeSpanInWeeks": "12",
+      "installationDate": "2026-06-28",
+      "id": "MQ-GRSJ"
+    },
+    {
+      "identifier": "0020",
+      "nickname": "Ponto Distance",
+      "latitude": 90,
+      "longitude": 90,
+      "batteryLifeSpanInWeeks": "14",
+      "installationDate": "2026-06-29",
+      "id": "K8qfVEi"
+    }
+  ],
+  "uploads": [
+    {
+      "id": "upl-003",
+      "cameraId": "AaQQ2oCfhGE",
+      "file": {
+        "name": "tamandua_bandeira_avistamento.mp4",
+        "sizeInKbs": 51200,
+        "status": "pending",
+        "createdAt": "2026-05-20T19:45:00.000Z",
+        "type": "video/mp4"
+      }
+    },
+    {
+      "id": "upl-004",
+      "cameraId": "eGWcXSWOqOU",
+      "file": {
+        "name": "capivara_lago_registro.jpg",
+        "sizeInKbs": 1870,
+        "status": "rejected",
+        "createdAt": "2026-05-21T11:00:00.000Z",
+        "type": "image/jpeg"
+      }
+    },
+    {
+      "id": "upl-005",
+      "cameraId": "SCLEXkm0XE0",
+      "file": {
+        "name": "veado_mateiro_rastejo.png",
+        "sizeInKbs": 5600,
+        "status": "in-evaluation",
+        "createdAt": "2026-05-22T06:30:00.000Z",
+        "type": "image/png"
+      }
+    }
+  ],
+  "ongs": [
+    {
+      "id": 1,
+      "nome": "Instituto Pantanal Vivo",
+      "cnpj": "12.345.678/0001-10",
+      "categoria": "Proteção de fauna",
+      "regiao": "MT",
+      "cidade": "Poconé",
+      "responsavel": "Marina Costa",
+      "email": "marina@pantanalvivo.org.br",
+      "telefone": "(65) 99999-1001",
+      "link": "https://pantanalvivo.org.br",
+      "descricao": "Atua com monitoramento de onças, proteção de habitat e resposta rápida em áreas alagadas do Pantanal.",
+      "necessidades": "Combustível para campo, manutenção de coleiras GPS e apoio veterinário.",
+      "capacidadeMensal": 18,
+      "apoio": [
+        "monitoramento",
+        "resgate",
+        "doacao"
+      ],
+      "imagem": ""
+    },
+    {
+      "id": 2,
+      "nome": "SOS Onças",
+      "cnpj": "22.333.444/0001-55",
+      "categoria": "Resgate e reabilitação",
+      "regiao": "AM",
+      "cidade": "Manaus",
+      "responsavel": "Carlos Mendes",
+      "email": "contato@sosoncas.org",
+      "telefone": "(92) 98888-2200",
+      "link": "https://sosoncas.org",
+      "descricao": "Rede de resgate especializada em fauna de grande porte com foco em reabilitação e soltura assistida.",
+      "necessidades": "Voluntários, drones de varredura e doações para alimentação.",
+      "capacidadeMensal": 12,
+      "apoio": [
+        "voluntariado",
+        "resgate",
+        "doacao"
+      ],
+      "imagem": ""
+    },
+    {
+      "id": 3,
+      "nome": "Instituto Onça Conservação",
+      "cnpj": "98.765.432/0001-66",
+      "categoria": "Pesquisa e educação",
+      "regiao": "MG",
+      "cidade": "Belo Horizonte",
+      "responsavel": "Fernanda Lima",
+      "email": "fernanda@ioc.org.br",
+      "telefone": "(31) 97777-3311",
+      "link": "https://ioc.org.br",
+      "descricao": "Conecta ciência, educação ambiental e uso de armadilhas fotográficas para apoiar políticas de conservação.",
+      "necessidades": "Monitoramento em campo, bolsas de pesquisa e novos pontos de captura de imagem.",
+      "capacidadeMensal": 24,
+      "apoio": [
+        "voluntariado",
+        "monitoramento"
+      ],
+      "imagem": ""
+    }
+  ],
+  "oncas": [
+    {
+      "id": 2,
+      "nome": "Tereza",
+      "codigo": "ONC-002",
+      "idade": 5,
+      "sexo": "Fêmea",
+      "especie": "Onça-pintada",
+      "localizacao": "Reserva Ecológica do Juruena",
+      "status": "Ativa",
+      "ongId": 2,
+      "cameraId": "fjLe2tpEajs",
+      "primeiroRegistro": "14/03/2021",
+      "ultimoRegistro": "28/04/2025",
+      "observacoes": "Monitorada por GPS."
+    },
+    {
+      "id": 3,
+      "nome": "Thor",
+      "codigo": "ONC-003",
+      "idade": 4,
+      "sexo": "Macho",
+      "especie": "Onça-parda",
+      "localizacao": "Estação Ecológica de Ipiranga",
+      "status": "Monitorada",
+      "ongId": 3,
+      "cameraId": "AaQQ2oCfhGE",
+      "primeiroRegistro": "22/09/2020",
+      "ultimoRegistro": "01/05/2025",
+      "observacoes": "Possui coleira de rastreamento."
+    },
+    {
+      "id": 4,
+      "nome": "Sol",
+      "codigo": "ONC-004",
+      "idade": 2,
+      "sexo": "Fêmea",
+      "especie": "Onça-pintada",
+      "localizacao": "Parque Estadual do Cantão",
+      "status": "Ativa",
+      "ongId": 2,
+      "cameraId": "eGWcXSWOqOU",
+      "primeiroRegistro": "18/01/2023",
+      "ultimoRegistro": "15/05/2025",
+      "observacoes": "Avistamentos frequentes."
+    },
+    {
+      "id": 5,
+      "nome": "Rajado",
+      "codigo": "ONC-005",
+      "idade": 6,
+      "sexo": "Macho",
+      "especie": "Onça-pintada",
+      "localizacao": "Parque Nacional do Pantanal",
+      "status": "Inativa",
+      "ongId": 1,
+      "cameraId": "SCLEXkm0XE0",
+      "primeiroRegistro": "11/07/2019",
+      "ultimoRegistro": "20/11/2024",
+      "observacoes": "Sem registros recentes."
+    }
+  ],
+  "ocorrencias": [
+    {
+      "id": "oco-001",
+      "tipoSituacao": "avistamento",
+      "localizacao": "Trilha do Córrego Fundo - MG",
+      "dataOcorrencia": "2026-06-21",
+      "horaOcorrencia": "18:20",
+      "descricaoDetalhada": "Pegadas recentes e avistamento breve próximo à mata ciliar.",
+      "contato": {
+        "nome": "Paulo Rocha",
+        "telefone": "(31) 97777-4455"
+      },
+      "evidencia": null,
+      "criadoEm": "2026-06-21T18:30:00.000Z"
+    },
+    {
+      "tipoSituacao": "foco_incendio",
+      "localizacao": "Um casal está fazendo uma fogueira perto da mata",
+      "dataOcorrencia": "2026-06-28",
+      "horaOcorrencia": "22:24",
+      "descricaoDetalhada": "Um casal está fazendo uma fogueira bem grande, ao noroeste da seção 4, aproximadamente 750m",
+      "contato": {
+        "nome": "Fernando R",
+        "telefone": "31993750285"
+      },
+      "evidencia": null,
+      "criadoEm": "2026-06-29T01:24:59.019Z",
+      "id": "llCNdce"
+    },
+    {
+      "tipoSituacao": "foco_incendio",
+      "localizacao": "500m leste da camera trap",
+      "dataOcorrencia": "2026-06-28",
+      "horaOcorrencia": "23:14",
+      "descricaoDetalhada": "Casal fez fogueira muito grande",
+      "contato": {
+        "nome": "Fernando",
+        "telefone": "31993750285"
+      },
+      "evidencia": null,
+      "criadoEm": "2026-06-29T02:14:36.497Z",
+      "id": "ZrrUw1k"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
