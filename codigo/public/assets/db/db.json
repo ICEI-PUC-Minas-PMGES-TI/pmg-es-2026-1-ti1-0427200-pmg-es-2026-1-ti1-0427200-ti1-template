@@ -1,0 +1,145 @@
+{
+  "usuarios": [
+    {
+      "id": 1,
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com"
+    },
+    {
+      "id": 2,
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com"
+    },
+    {
+      "id": 3,
+      "login": "rommel",
+      "senha": "123",
+      "nome": "Rommel",
+      "email": "rommel@gmail.com"
+    }
+  ],
+
+  "empresas": [
+    {
+      "id": 1,
+      "nome": "BhTech Solutions",
+      "localizacao": "Belo Horizonte, MG",
+      "setor": "Tecnologia",
+      "descricao": "Empresa focada em soluções backend."
+    },
+    {
+      "id": 2,
+      "nome": "InovaWeb Agency",
+      "localizacao": "Belo Horizonte, MG",
+      "setor": "Marketing Digital",
+      "descricao": "Agência especializada em campanhas digitais."
+    },
+    {
+      "id": 3,
+      "nome": "Sabor Mineiro",
+      "cnpj": "91031284591233",
+      "email": "atendimento@sabormineiro.com",
+      "telefone": "(31) 97777-2222",
+      "setor": "Alimentação",
+      "localizacao": "Contagem, MG"
+    },
+    {
+      "id": 4,
+      "nome": "Eco Energia Brasil",
+      "cnpj": "78935412334782",
+      "email": "suporte@ecoenergia.com",
+      "telefone": "(11) 96666-3333",
+      "setor": "Energia Sustentável",
+      "localizacao": "São Paulo, SP"
+    }
+  ],
+
+  "vagas": [
+    {
+      "id": 1,
+      "titulo": "Desenvolvedor Front-end",
+      "empresa": "Tech Minas",
+      "localizacao": "Belo Horizonte, MG",
+      "tipo": "CLT",
+      "tipo_contrato": "CLT",
+      "modelo": "Híbrido",
+      "salario": "R$ 4.000 – R$ 6.000",
+      "descricao": "Buscamos desenvolvedor front-end com experiência em React e boas práticas de CSS.",
+      "requisitos": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "data_publicacao": "2026-05-20",
+      "lat": -19.9167,
+      "lng": -43.9345,
+      "ativa": true
+    },
+    {
+      "id": 2,
+      "titulo": "Desenvolvedor Back-end",
+      "empresa": "Tech Minas",
+      "localizacao": "Belo Horizonte, MG",
+      "tipo": "PJ",
+      "tipo_contrato": "PJ",
+      "modelo": "Remoto",
+      "salario": "R$ 6.000 – R$ 9.000",
+      "descricao": "Vaga para desenvolvedor back-end com foco em Node.js e APIs REST.",
+      "requisitos": [
+        "Node.js",
+        "SQL",
+        "API REST",
+        "Git"
+      ],
+      "data_publicacao": "2026-05-22",
+      "lat": -19.9305,
+      "lng": -43.9561,
+      "ativa": true
+    },
+    {
+      "id": 3,
+      "titulo": "Designer UI/UX",
+      "empresa": "InovaWeb Agency",
+      "localizacao": "São Paulo, SP",
+      "tipo": "PJ",
+      "tipo_contrato": "PJ",
+      "modelo": "Remoto",
+      "salario": "R$ 4.500 – R$ 7.000",
+      "descricao": "Criação de interfaces intuitivas e prototipagem de produtos digitais. Figma obrigatório.",
+      "requisitos": [
+        "Figma",
+        "Prototipagem",
+        "Design System",
+        "UX Research"
+      ],
+      "data_publicacao": "2026-05-25",
+      "lat": -23.5505,
+      "lng": -46.6333,
+      "ativa": true
+    }
+  ],
+
+  "candidatos": [
+    {
+      "id": "A",
+      "nome": "Ana Carolina Silva",
+      "cidade": "São Paulo, SP",
+      "compatibilidade": 85,
+      "experiencia": "5 anos e 3 meses",
+      "habilidades": ["Marketing Digital", "SEO", "Google Ads"]
+    },
+    {
+      "id": "B",
+      "nome": "Lucas Fernandes",
+      "cidade": "São Paulo, SP",
+      "compatibilidade": 72,
+      "experiencia": "3 anos e 8 meses",
+      "habilidades": ["Marketing Digital", "SEO", "Redes Sociais"]
+    }
+  ]
+}

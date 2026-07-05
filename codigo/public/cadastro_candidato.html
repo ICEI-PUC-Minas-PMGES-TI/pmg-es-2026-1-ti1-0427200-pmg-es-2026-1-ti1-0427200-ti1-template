@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Candidato - BH Works</title>
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+  <main class="main-wrapper">
+    <section class="form-area">
+      <div class="banner-topo banner-topo-auth">
+                <div class="topbar">
+                    <a href="index.html" class="logo">BH WORKS</a>
+
+                    <nav class="menu">
+                        <a href="listagem_vagas.html">Vagas</a>
+                        <a href="listagem_empresas.html">Empresas</a>
+                        <a href="mapa.html">Mapa</a>
+                        <a id="login-link" href="login.html">Login</a>
+                    </nav>
+                </div>
+            </div>
+      <h1>Cadastro de Candidato</h1>
+      <p class="sub-header">Crie seu perfil para acessar vagas, salvar oportunidades e participar dos processos seletivos.</p>
+
+      <div id="mensagem" class="mensagem" aria-live="polite"></div>
+
+      <form id="form-candidato">
+        <div class="fields-grid">
+          <div class="field full">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" placeholder="Digite seu nome completo" autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="login">Login de acesso</label>
+            <input type="text" id="login" placeholder="Ex: maria.silva" autocomplete="username">
+          </div>
+
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail" autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" placeholder="Crie uma senha" autocomplete="new-password">
+          </div>
+
+          <div class="field">
+            <label for="confirmar">Confirmar senha</label>
+            <input type="password" id="confirmar" placeholder="Confirme a senha" autocomplete="new-password">
+          </div>
+
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" placeholder="Digite seu telefone" autocomplete="tel">
+          </div>
+
+          <div class="field">
+            <label for="localizacao">Localização</label>
+            <input type="text" id="localizacao" placeholder="Cidade ou bairro" autocomplete="address-level2">
+          </div>
+
+          <div class="field full">
+            <label for="curriculo">Currículo <span>opcional</span></label>
+            <div class="file-row">
+              <label class="file-btn" for="curriculo">Selecionar arquivo</label>
+              <input type="file" id="curriculo" accept=".pdf,.doc,.docx">
+              <span class="file-name" id="fileName">Nenhum arquivo selecionado</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="botoes-container">
+          <button type="submit" class="btn" id="btn-cadastrar">Cadastrar candidato</button>
+          <a class="btn btn-secundario" href="login.html">Já tenho login</a>
+        </div>
+      </form>
+    </section>
+
+    <section class="banner-area">
+      <div class="banner-topo">
+        <a href="index.html">Home</a>
+        <a href="listagem_vagas.html">Vagas</a>
+        <a href="listagem_empresas.html">Empresas</a>
+      </div>
+
+      <div class="banner-conteudo">
+        <h2>Seu próximo passo começa com um perfil bem feito.</h2>
+        <p>Cadastre seus dados, mantenha seu acesso pronto e encontre oportunidades alinhadas ao seu momento profissional.</p>
+        <div class="tag-container">
+          <span class="tag">Perfil</span>
+          <span class="tag">Vagas</span>
+          <span class="tag">Currículo</span>
+          <span class="tag">BH Works</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="./assets/js/api.js"></script>
+  <script src="./assets/js/cadastro_candidato.js"></script>
+</body>
+</html>

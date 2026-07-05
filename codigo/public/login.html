@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login de Candidato - BH Works</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+    <main class="main-wrapper">
+        <section class="login-area">
+            <div class="banner-topo banner-topo-auth">
+                <div class="topbar">
+                    <a href="index.html" class="logo">BH WORKS</a>
+
+                    <nav class="menu">
+                        <a href="listagem_vagas.html">Vagas</a>
+                        <a href="listagem_empresas.html">Empresas</a>
+                        <a href="mapa.html">Mapa</a>
+                        <a id="login-link" href="login.html">Login</a>
+                    </nav>
+                </div>
+            </div>
+            <h1>Login de Candidato</h1>
+            <p class="sub-header">Entre para acompanhar vagas, salvar oportunidades e acessar sua área de candidato dentro da plataforma.</p>
+
+            <div id="mensagem" class="mensagem" aria-live="polite"></div>
+
+            <form id="login-form" method="post">
+                <div class="form-group">
+                    <label for="username">Login</label>
+                    <input type="text" name="username" id="username" placeholder="Digite seu login" autocomplete="username">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Senha</label>
+                    <input type="password" name="password" id="password" placeholder="Digite sua senha" autocomplete="current-password">
+                </div>
+
+                <div class="botoes-container">
+                    <button type="submit" class="btn">Entrar</button>
+                    <a class="btn" href="cadastro_candidato.html">Cadastrar candidato</a>
+                </div>
+            </form>
+
+            <div class="atalhos">
+                <a class="link-simples" href="index.html">Voltar para home</a>
+                <a class="link-simples" href="login_empresas.html">Login de empresa</a>
+            </div>
+
+            <div class="demo-box">
+                <p><strong>Conta de candidato para teste</strong></p>
+                <p>Login: <strong>admin</strong> | Senha: <strong>123</strong></p>
+                <p>Login: <strong>user</strong> | Senha: <strong>123</strong></p>
+            </div>
+        </section>
+
+        <section class="banner-area">
+            <div class="banner-topo">
+                <a class="banner-link" href="listagem_vagas.html">Vagas</a>
+                <a class="banner-link" href="listagem_empresas.html">Empresas</a>
+                <a class="banner-link" href="mapa.html">Mapa</a>
+            </div>
+
+            <div class="banner-conteudo">
+                <h2>Encontre sua próxima oportunidade em BH.</h2>
+                <p>Use a plataforma para explorar vagas, conhecer empresas e manter seu acesso pronto para acompanhar novas oportunidades.</p>
+                <div class="tag-container">
+                    <span class="tag">Candidatos</span>
+                    <span class="tag">Vagas</span>
+                    <span class="tag">Empresas</span>
+                    <span class="tag">BH Works</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./assets/js/api.js"></script>
+    <script src="./assets/js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Vagas - BH Works</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+
+<div class="main-wrapper">
+    <header class="banner-topo">
+        <div class="topbar">
+            <a href="index.html" class="logo">BH WORKS</a>
+
+            <nav class="menu">
+                <a href="listagem_vagas.html">Vagas</a>
+                <a href="listagem_empresas.html">Empresas</a>
+                <a href="mapa.html">Mapa</a>
+                <a href="favoritos.html">Favoritos</a>
+                <a id="login-link" href="login.html">Login</a>
+                <a href="sobre.html">Sobre</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="conteudo">
+        <section class="secao">
+            <h2>Vagas Disponíveis</h2>
+            <p>Encontre a sua próxima oportunidade. Filtre por cargo, empresa ou tecnologia.</p>
+            <input type="text" id="campopesquisa" class="campo-pesquisa-grande" placeholder="Pesquisar por cargo, empresa ou tecnologia...">
+        </section>
+        <section id="listavagas" class="grid-vagas"></section>
+    </main>
+    <footer class="rodape">BH Works - Plataforma de vagas, empresas e candidatos</footer>
+</div>
+<script src="./assets/js/api.js"></script>
+<script src="./assets/js/listagem_vagas.js"></script>
+<script src="./assets/js/menu.js"></script>
+
+</body>
+</html>

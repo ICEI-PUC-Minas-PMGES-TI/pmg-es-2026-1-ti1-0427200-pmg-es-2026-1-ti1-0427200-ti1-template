@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comparação de Candidatos - BH Works</title>
+  <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="logo">BH WORKS</div>
+    <nav class="menu">
+      <a href="index.html">Home</a>
+      <a href="listagem_vagas.html">Vagas</a>
+      <a href="listagem_empresas.html">Empresas</a>
+      <a href="gerenciar_vagas.html">Gerenciar</a>
+    </nav>
+    <div class="usuario">Painel da empresa</div>
+  </header>
+
+  <main class="container">
+    <section class="principal">
+      <a href="gerenciar_vagas.html" class="voltar">Voltar para vagas</a>
+
+      <div class="hero-comparacao">
+        <div>
+          <span class="tag">Seleção</span>
+          <h1>Comparação de candidatos</h1>
+          <p class="subtitulo">Compare os principais dados lado a lado e escolha quem avança no processo seletivo.</p>
+        </div>
+      </div>
+
+      <div class="comparacao">
+        <div class="linha topo-candidatos">
+          <div class="candidato">
+            <div class="avatar avatar-a"></div>
+            <div>
+              <h2 id="nome-a"></h2>
+              <p id="nomecompleto-a"></p>
+              <span id="cidade-a"></span>
+            </div>
+            <button id="btn-perfil-a">Ver perfil</button>
+          </div>
+
+          <div class="vs">VS</div>
+
+          <div class="candidato">
+            <div class="avatar avatar-b"></div>
+            <div>
+              <h2 id="nome-b"></h2>
+              <p id="nomecompleto-b"></p>
+              <span id="cidade-b"></span>
+            </div>
+            <button id="btn-perfil-b">Ver perfil</button>
+          </div>
+        </div>
+
+        <div id="linhas-comparacao"></div>
+      </div>
+    </section>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Vaga</h3>
+        <p id="vaga-titulo"></p>
+        <span id="vaga-publicado"></span>
+      </div>
+
+      <div class="card">
+        <h3>Resumo da comparação</h3>
+        <div class="recomendado">
+          <strong id="recomendado-nome"></strong>
+          <p>Mais alinhado à vaga</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Destaques</h3>
+        <ul id="lista-destaques"></ul>
+      </div>
+
+      <div class="card">
+        <h3>Próximos passos</h3>
+        <button id="btn-avancar-a" class="btn-escuro"></button>
+        <button id="btn-avancar-b" class="btn-claro"></button>
+        <a href="perfil_ideal.html" class="btn-claro link-botao">Ver perfil ideal</a>
+      </div>
+    </aside>
+  </main>
+  <script src="./assets/js/api.js"></script>
+  <script src="./assets/js/comparacao_candidatos.js"></script>
+</body>
+</html>

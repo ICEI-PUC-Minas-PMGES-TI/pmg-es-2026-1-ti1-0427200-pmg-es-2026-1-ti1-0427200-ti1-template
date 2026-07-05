@@ -1,0 +1,32 @@
+@media (max-width: 768px) {
+  .banner-topo {
+    padding: 24px 20px;
+    min-height: auto;
+  }
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .banner-topo .logo {
+    font-size: 28px;
+  }
+
+  .banner-topo .menu {
+    justify-content: flex-start;
+  }
+
+  .banner-topo .menu a {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  .conteudo {
+    padding: 24px 20px;
+  }
+
+  .login-area {
+    padding: 24px 20px;
+  }
+}

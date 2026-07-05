@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <title>Cadastro de Vaga - BH Works</title>
+</head>
+<body>
+    <main class="main-wrapper">
+        <section class="form-area" id="area-formulario">
+            <div class="banner-topo banner-topo-auth">
+                <div class="topbar">
+                    <a href="index.html" class="logo">BH WORKS</a>
+
+                    <nav class="menu">
+                        <a href="listagem_vagas.html">Vagas</a>
+                        <a href="listagem_empresas.html">Empresas</a>
+                        <a href="mapa.html">Mapa</a>
+                        <a id="login-link" href="login.html">Login</a>
+                    </nav>
+                </div>
+            </div>
+            <h1>Cadastro de Vaga</h1>
+            <p class="sub-header">Publique uma oportunidade vinculada à empresa logada na plataforma.</p>
+
+            <div id="empresa-box" class="empresa-box">
+                <span>Empresa logada</span>
+                <strong id="empresa-logada-nome">Carregando...</strong>
+            </div>
+
+            <div id="mensagem" class="mensagem" aria-live="polite"></div>
+
+            <form id="vagaForm">
+                <div class="fields-grid">
+                    <div class="field full">
+                        <label for="titulo">Título da vaga</label>
+                        <input type="text" id="titulo" placeholder="Ex: Desenvolvedor Backend" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" placeholder="Empresa logada" readonly required>
+                    </div>
+
+                    <div class="field">
+                        <label for="localizacao">Localização</label>
+                        <input type="text" id="localizacao" placeholder="Ex: Belo Horizonte, MG" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="salario">Salário</label>
+                        <input type="text" id="salario" placeholder="Ex: R$ 8.000,00">
+                    </div>
+
+                    <div class="field">
+                        <label for="tipoContrato">Tipo de contrato</label>
+                        <select id="tipoContrato" required>
+                            <option value="">Selecione</option>
+                            <option value="CLT">CLT</option>
+                            <option value="PJ">PJ</option>
+                            <option value="Temporário">Temporário</option>
+                            <option value="Estágio">Estágio</option>
+                            <option value="Aprendiz">Aprendiz</option>
+                        </select>
+                    </div>
+
+                    <div class="field full">
+                        <label for="descricao">Descrição</label>
+                        <textarea id="descricao" placeholder="Descreva as responsabilidades e atividades" required></textarea>
+                    </div>
+
+                    <div class="field full">
+                        <label for="requisitos">Requisitos <span>um por linha</span></label>
+                        <textarea id="requisitos" placeholder="Node.js&#10;Banco de dados&#10;Git e metodologias ágeis" required></textarea>
+                    </div>
+                </div>
+
+                <div class="botoes-container">
+                    <button type="submit" class="btn">Cadastrar vaga</button>
+                    <a class="btn btn-secundario" href="index.html">Voltar para home</a>
+                </div>
+            </form>
+        </section>
+
+        <section class="bloqueio-area" id="area-bloqueio" style="display:none;">
+            <div class="logo">BH WORKS</div>
+            <h1>Acesso de empresa necessário</h1>
+            <p class="sub-header">O cadastro de vagas aparece apenas para empresas cadastradas e logadas.</p>
+            <div class="botoes-container">
+                <a class="btn" href="login_empresas.html">Login de empresa</a>
+                <a class="btn btn-secundario" href="cadastro_empresas.html">Cadastrar empresa</a>
+            </div>
+        </section>
+
+        <section class="banner-area">
+            <div class="banner-topo">
+                <a class="banner-link" href="index.html">Home</a>
+                <a class="banner-link" href="listagem_vagas.html">Vagas</a>
+                <a class="banner-link" href="listagem_empresas.html">Empresas</a>
+            </div>
+
+            <div class="banner-conteudo">
+                <h2>Publique oportunidades com a cara da sua empresa.</h2>
+                <p>Cadastre vagas com descrição, requisitos, salário e contrato para atrair candidatos mais alinhados.</p>
+                <div class="tag-container">
+                    <span class="tag">Empresas</span>
+                    <span class="tag">Vagas</span>
+                    <span class="tag">Contratação</span>
+                    <span class="tag">BH Works</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="./assets/js/api.js"></script>
+    <script src="./assets/js/cadastro_vagas.js"></script>
+</body>
+</html>
